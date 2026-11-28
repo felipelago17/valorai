@@ -9,6 +9,17 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-11-28
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Federal state of Vienna, Austria, publishes new data center strategy](https://www.datacenterdynamics.com/en/news/sebastian-gemkow/)
+- **[Data Center Dynamics]** [The hidden reliability layer in data centers: why physical connections matter more than ever](https://www.datacenterdynamics.com/en/opinions/the-hidden-reliability-layer-in-data-centers-why-physical-connections-matter-more-than-ever/)
+- **[Data Center Dynamics]** [Sponsored: When batteries fail, can data centers contain the fire?](https://www.datacenterdynamics.com/en/marketwatch/when-batteries-fail-can-data-centers-contain-the-fire/)
+- **[Data Center Dynamics]** [Built different: Inside TRG’s homegrown data center business](https://www.datacenterdynamics.com/en/analysis/trg-data-center-houston-atlanta/)
+
+---
+
 ## 2026-11-27
 
 ### Industry & Market
