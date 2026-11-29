@@ -9,6 +9,16 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-11-29
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [AI data center developer Lian plans $500m IPO in London, UK](https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/)
+- **[Data Center Dynamics]** [Construction begins on AI data center for Leipzig University, Germany](https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/)
+- **[Data Center Dynamics]** [Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter](https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/)
+
+---
+
 ## 2026-11-28
 
 ### Energy & Infrastructure Cost

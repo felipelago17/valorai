@@ -1,27 +1,21 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "items": [
     {
-      "title": "Federal state of Vienna, Austria, publishes new data center strategy",
-      "url": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
+      "title": "AI data center developer Lian plans $500m IPO in London, UK",
+      "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "The hidden reliability layer in data centers: why physical connections matter more than ever",
-      "url": "https://www.datacenterdynamics.com/en/opinions/the-hidden-reliability-layer-in-data-centers-why-physical-connections-matter-more-than-ever/",
+      "title": "Construction begins on AI data center for Leipzig University, Germany",
+      "url": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Sponsored: When batteries fail, can data centers contain the fire?",
-      "url": "https://www.datacenterdynamics.com/en/marketwatch/when-batteries-fail-can-data-centers-contain-the-fire/",
-      "source": "Data Center Dynamics",
-      "category": "Energy & Infrastructure Cost"
-    },
-    {
-      "title": "Built different: Inside TRG’s homegrown data center business",
-      "url": "https://www.datacenterdynamics.com/en/analysis/trg-data-center-houston-atlanta/",
+      "title": "Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter",
+      "url": "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     }
