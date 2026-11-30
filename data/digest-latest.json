@@ -1,21 +1,435 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
-      "title": "AI data center developer Lian plans $500m IPO in London, UK",
-      "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+      "title": "Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania -- by Youssef Benzarti, Santiago Garriga, Darío Tortarolo",
+      "url": "https://www.nber.org/papers/w36065#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Who Benefits from Remote Work? -- by Abhinav Gupta, Arpit Gupta, Elena Simintzi",
+      "url": "https://www.nber.org/papers/w36067#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Middle Powers and a Rupturing Global Order -- by George Cui, Nicolas Fernandez-Arias, Pierre-Olivier Gourinchas, Gee Hee Hong, Nan Li, Andrea F. Presbitero, Petia Topalova, Shihangyin (Frank) Zhang, Robert Zymek",
+      "url": "https://www.nber.org/papers/w36068#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility -- by Zachary Ward",
+      "url": "https://www.nber.org/papers/w36069#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Who Wants Carbon Offsets? And Why It Matters -- by Matthew J. Kotchen, Andrew J. Vogt",
+      "url": "https://www.nber.org/papers/w36071#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Union Earnings Gaps and Membership Dynamics -- by Henry S. Farber, Stephen Machin",
+      "url": "https://www.nber.org/papers/w36072#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Competitive Effects of Vertical Integration Under Uncertainty and Incomplete Insurance -- by Ali Hortaçsu, Keisuke Ito, Eric Richert",
+      "url": "https://www.nber.org/papers/w36073#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States -- by Melissa Schettini Kearney, Riley Wilson, Alden Q. Barson",
+      "url": "https://www.nber.org/papers/w36075#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Gender Disparities in the Welfare Effect of the Minimum Wage -- by Decio Coviello, Erika Deserranno, Nicola Persico",
+      "url": "https://www.nber.org/papers/w36076#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Algorithms for Predictive Analytics: Communication, Privacy and Weights -- by Weili Ding, Steven F. Lehrer, Tian Xie",
+      "url": "https://www.nber.org/papers/w36078#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Nonwage Benefits at Small Firms: Evidence from Payroll Records -- by Adam Bloomfield, Nich Tremper, Sita Slavov",
+      "url": "https://www.nber.org/papers/w36079#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation -- by Oded Galor",
+      "url": "https://www.nber.org/papers/w36083#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending -- by Yuriy Gorodnichenko, Philipp Heil",
+      "url": "https://www.nber.org/papers/w36084#fromrss",
+      "source": "NBER Working Papers",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Emulating an Integrated Assessment Model to Project Long-Term Emissions and Carbon Dioxide Removal Pathways to 2300",
+      "url": "https://arxiv.org/abs/2611.34963",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Actionable Organizational States and Decision Complexity",
+      "url": "https://arxiv.org/abs/2611.35130",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Unpriced Internal Externalities and Structural Inefficiency in Organizations",
+      "url": "https://arxiv.org/abs/2611.35139",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "The Graded Kilobyte: Assembling a Commodity Market for AI Inference",
+      "url": "https://arxiv.org/abs/2611.35740",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Perks Under Pressure? Demand Shocks and Firm Provision of Workplace Amenities",
+      "url": "https://arxiv.org/abs/2611.36159",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Corruption Perceptions and Revealed Behavior: Evidence from a Laboratory Experiment",
+      "url": "https://arxiv.org/abs/2611.36701",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Disentangling the Impact of Contracts for Difference on Sequential Electricity Markets: An Iberian Case Study",
+      "url": "https://arxiv.org/abs/2611.37691",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Quantifying Human-AI Synergy",
+      "url": "https://arxiv.org/abs/2611.36154",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "The Value of Personalization in Large Language Model Responses",
+      "url": "https://arxiv.org/abs/2611.37536",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Dual first-order methods for efficient computation of convex hull prices",
+      "url": "https://arxiv.org/abs/2504.01474",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Data Center Constructions in the United States: When and How does Local Resistance Succeed?",
+      "url": "https://arxiv.org/abs/2611.35260",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Hidden in the Reasons: A Fairness Audit of LLM Mortgage Underwriting with Real HMDA Applications",
+      "url": "https://arxiv.org/abs/2611.35677",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "The question of AI authorship: Literary-theoretical perspectives",
+      "url": "https://arxiv.org/abs/2611.35708",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Screening Communal Water Point Functionality and Nominal Capacity in Rural Nigeria: A Geospatial Machine Learning Approach Using an Open Water Point Registry",
+      "url": "https://arxiv.org/abs/2611.35761",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Clearing the Fog of War: Lessons from Vibe Coding a Red Alert Map Hacker",
+      "url": "https://arxiv.org/abs/2611.35774",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Shaping Sustainability Education in Electrical and Computer Engineering",
+      "url": "https://arxiv.org/abs/2611.36469",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Environmental Impact of Hardware Usage and Replacement Practices in Local AI Training",
+      "url": "https://arxiv.org/abs/2611.36719",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Using Language Models to Predict Group Experiment Results",
+      "url": "https://arxiv.org/abs/2611.36776",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Measuring the Human Contribution When AI Is Allowed: Psychometric Foundations for Work-Sample Tests of AI Use",
+      "url": "https://arxiv.org/abs/2611.37080",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "The Impact of Blockchain Governance on Network Scaling",
+      "url": "https://arxiv.org/abs/2611.37435",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Critical Model Lifecycle Dependency for Scientific Progress",
+      "url": "https://arxiv.org/abs/2611.37612",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "url": "https://arxiv.org/abs/2611.35183",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "url": "https://arxiv.org/abs/2611.35187",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Customer Segmentation and Purchase Prediction Using Explainable AI",
+      "url": "https://arxiv.org/abs/2611.35373",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "NFTBench: LLM Agents on Executable NFT Tasks",
+      "url": "https://arxiv.org/abs/2611.35667",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Negotiating Future Visions with AI-Generated Images in Cooperative Design Workshops",
+      "url": "https://arxiv.org/abs/2611.36135",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance",
+      "url": "https://arxiv.org/abs/2611.36355",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
+      "url": "https://arxiv.org/abs/2611.36714",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+      "url": "https://arxiv.org/abs/2611.36730",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Building Resilience in Immature Organisations Against Cyber Crises Through Immersive Training",
+      "url": "https://arxiv.org/abs/2611.37487",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Generative Video Anonymization: Whole-Body Identity Suppression with Scene and Action Preservation",
+      "url": "https://arxiv.org/abs/2611.37582",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
+      "url": "https://arxiv.org/abs/2611.37596",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "NudgeRank: Digital Algorithmic Nudging for Personalized Health",
+      "url": "https://arxiv.org/abs/2407.20241",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "AI-driven imitation can increase semantic diversity in news while omitting source information",
+      "url": "https://arxiv.org/abs/2503.16021",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "The Tragedy of Productivity: A Unified Framework for Diagnosing Coordination Failures in Labor Markets and AI Governance",
+      "url": "https://arxiv.org/abs/2512.05995",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Phantom Citations or Phantom Detectors? A Source-Level Re-Audit of Reference Integrity in AI Survey Papers",
+      "url": "https://arxiv.org/abs/2601.17431",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential",
+      "url": "https://arxiv.org/abs/2607.12235",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Do Social Influence Pressures Move LLM Agents? Evidence from Delegated Audit Judgment",
+      "url": "https://arxiv.org/abs/2611.00508",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "WaLLM: Understanding Use and Engagement with a General-Purpose LLM on WhatsApp",
+      "url": "https://arxiv.org/abs/2505.08894",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Are Language Models Sensitive to Morally Irrelevant Distractors?",
+      "url": "https://arxiv.org/abs/2602.09416",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Protocol-Embedded Compliance for Privacy-Preserving, Non-Custodial Digital Payments",
+      "url": "https://arxiv.org/abs/2608.17145",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "A three-dimensional typology of agency for advanced AI systems",
+      "url": "https://arxiv.org/abs/2608.20041",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "How M Group built a platform-led operating model to deliver better and faster outcomes for its clients",
+      "url": "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients",
+      "source": "McKinsey Insights",
+      "category": "Management & Strategy"
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source": "MIT Technology Review",
+      "category": "Industry & Market"
+    },
+    {
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "source": "MIT Technology Review",
+      "category": "Industry & Market"
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source": "MIT Technology Review",
+      "category": "Industry & Market"
+    },
+    {
+      "title": "Microchip Technology to spin out data center unit into standalone company dubbed PMCS",
+      "url": "https://www.datacenterdynamics.com/en/news/microchip-technology-to-spin-out-data-center-unit-into-standalone-company-dubbed-pmcs/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Construction begins on AI data center for Leipzig University, Germany",
-      "url": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+      "title": "From servers to racks: how agentic AI is reshaping data centers",
+      "url": "https://www.datacenterdynamics.com/en/opinions/from-servers-to-racks-how-agentic-ai-is-reshaping-data-centers/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter",
-      "url": "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/",
+      "title": "Latos proposes £120m AI data center in Cumbria, UK",
+      "url": "https://www.datacenterdynamics.com/en/news/latos-proposes-120m-ai-data-center-in-cumbria-uk/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Core Scientific closes $1 billion+ credit agreement",
+      "url": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Ark's £2bn data center scheme in Watford, UK, rejected by planners",
+      "url": "https://www.datacenterdynamics.com/en/news/arks-2bn-data-center-scheme-in-watford-uk-rejected-by-planners/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "300MW data center and energy campus proposed outside Newcastle, Australia",
+      "url": "https://www.datacenterdynamics.com/en/news/300mw-data-center-and-energy-campus-proposed-outside-newcastle-australia/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "AI data centers force network operators to wait up to 18 months for equipment",
+      "url": "https://www.datacenterdynamics.com/en/news/ai-data-centers-force-network-operators-to-wait-up-to-18-months-for-equipment/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Orange suffers data center fire in France - no reported impact to operations",
+      "url": "https://www.datacenterdynamics.com/en/news/orange-suffers-data-center-fire-in-france-no-reported-impact-to-operations/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Iron Mountain breaks ground on second data center at Chennai campus, India",
+      "url": "https://www.datacenterdynamics.com/en/news/iron-mountain-breaks-ground-on-second-data-center-at-chennai-campus-india/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Keppel breaks ground on 60MW data center outside Seoul, South Korea",
+      "url": "https://www.datacenterdynamics.com/en/news/keppel-breaks-ground-on-60mw-data-center-outside-seoul-south-korea/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "EIA opens consultation on mandatory data center energy reporting in US market",
+      "url": "https://www.datacenterdynamics.com/en/news/eia-opens-consultation-on-mandatory-data-center-energy-reporting-in-us-market/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/south-koreas/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "GPX Global Systems to sell Egyptian data center portfolio for $145m",
+      "url": "https://www.datacenterdynamics.com/en/news/gpx-global-systems-to-sell-egyptian-data-center-portfolio-for-145m/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     }

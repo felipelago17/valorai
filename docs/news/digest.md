@@ -9,6 +9,50 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-11-30
+
+### Research & Working Papers
+
+- **[NBER Working Papers]** [Easy to Collect, Costly to Bear: Mobile Money Taxation and Network Spillovers in Tanzania -- by Youssef Benzarti, Santiago Garriga, Darío Tortarolo](https://www.nber.org/papers/w36065#fromrss)
+- **[NBER Working Papers]** [Who Benefits from Remote Work? -- by Abhinav Gupta, Arpit Gupta, Elena Simintzi](https://www.nber.org/papers/w36067#fromrss)
+- **[NBER Working Papers]** [Middle Powers and a Rupturing Global Order -- by George Cui, Nicolas Fernandez-Arias, Pierre-Olivier Gourinchas, Gee Hee Hong, Nan Li, Andrea F. Presbitero, Petia Topalova, Shihangyin (Frank) Zhang, Robert Zymek](https://www.nber.org/papers/w36068#fromrss)
+- **[NBER Working Papers]** [The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility -- by Zachary Ward](https://www.nber.org/papers/w36069#fromrss)
+- **[NBER Working Papers]** [Who Wants Carbon Offsets? And Why It Matters -- by Matthew J. Kotchen, Andrew J. Vogt](https://www.nber.org/papers/w36071#fromrss)
+- **[NBER Working Papers]** [Union Earnings Gaps and Membership Dynamics -- by Henry S. Farber, Stephen Machin](https://www.nber.org/papers/w36072#fromrss)
+- **[NBER Working Papers]** [Competitive Effects of Vertical Integration Under Uncertainty and Incomplete Insurance -- by Ali Hortaçsu, Keisuke Ito, Eric Richert](https://www.nber.org/papers/w36073#fromrss)
+- **[NBER Working Papers]** [Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States -- by Melissa Schettini Kearney, Riley Wilson, Alden Q. Barson](https://www.nber.org/papers/w36075#fromrss)
+- **[NBER Working Papers]** [Gender Disparities in the Welfare Effect of the Minimum Wage -- by Decio Coviello, Erika Deserranno, Nicola Persico](https://www.nber.org/papers/w36076#fromrss)
+- **[NBER Working Papers]** [Algorithms for Predictive Analytics: Communication, Privacy and Weights -- by Weili Ding, Steven F. Lehrer, Tian Xie](https://www.nber.org/papers/w36078#fromrss)
+- **[NBER Working Papers]** [Nonwage Benefits at Small Firms: Evidence from Payroll Records -- by Adam Bloomfield, Nich Tremper, Sita Slavov](https://www.nber.org/papers/w36079#fromrss)
+- **[NBER Working Papers]** [The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation -- by Oded Galor](https://www.nber.org/papers/w36083#fromrss)
+
+### Management & Strategy
+
+- **[McKinsey Insights]** [How M Group built a platform-led operating model to deliver better and faster outcomes for its clients](https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)
+- **[MIT Technology Review]** [The Download: AI’s prediction revolution and Starlink’s Iran controversy](https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/)
+- **[MIT Technology Review]** [Greater Zurich: A frontier lab for physical AI](https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Microchip Technology to spin out data center unit into standalone company dubbed PMCS](https://www.datacenterdynamics.com/en/news/microchip-technology-to-spin-out-data-center-unit-into-standalone-company-dubbed-pmcs/)
+- **[Data Center Dynamics]** [From servers to racks: how agentic AI is reshaping data centers](https://www.datacenterdynamics.com/en/opinions/from-servers-to-racks-how-agentic-ai-is-reshaping-data-centers/)
+- **[Data Center Dynamics]** [Latos proposes £120m AI data center in Cumbria, UK](https://www.datacenterdynamics.com/en/news/latos-proposes-120m-ai-data-center-in-cumbria-uk/)
+- **[Data Center Dynamics]** [Core Scientific closes $1 billion+ credit agreement](https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/)
+- **[Data Center Dynamics]** [Ark's £2bn data center scheme in Watford, UK, rejected by planners](https://www.datacenterdynamics.com/en/news/arks-2bn-data-center-scheme-in-watford-uk-rejected-by-planners/)
+- **[Data Center Dynamics]** [300MW data center and energy campus proposed outside Newcastle, Australia](https://www.datacenterdynamics.com/en/news/300mw-data-center-and-energy-campus-proposed-outside-newcastle-australia/)
+- **[Data Center Dynamics]** [AI data centers force network operators to wait up to 18 months for equipment](https://www.datacenterdynamics.com/en/news/ai-data-centers-force-network-operators-to-wait-up-to-18-months-for-equipment/)
+- **[Data Center Dynamics]** [Orange suffers data center fire in France - no reported impact to operations](https://www.datacenterdynamics.com/en/news/orange-suffers-data-center-fire-in-france-no-reported-impact-to-operations/)
+- **[Data Center Dynamics]** [Iron Mountain breaks ground on second data center at Chennai campus, India](https://www.datacenterdynamics.com/en/news/iron-mountain-breaks-ground-on-second-data-center-at-chennai-campus-india/)
+- **[Data Center Dynamics]** [Keppel breaks ground on 60MW data center outside Seoul, South Korea](https://www.datacenterdynamics.com/en/news/keppel-breaks-ground-on-60mw-data-center-outside-seoul-south-korea/)
+- **[Data Center Dynamics]** [EIA opens consultation on mandatory data center energy reporting in US market](https://www.datacenterdynamics.com/en/news/eia-opens-consultation-on-mandatory-data-center-energy-reporting-in-us-market/)
+- **[Data Center Dynamics]** [SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers](https://www.datacenterdynamics.com/en/news/south-koreas/)
+
+---
+
 ## 2026-11-29
 
 ### Energy & Infrastructure Cost
