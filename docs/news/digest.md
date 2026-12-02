@@ -9,6 +9,53 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-02
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [Too fast to adjust: AI adoption speed and finite adjustment capacity](https://arxiv.org/abs/2611.38254)
+- **[arXiv econ.GN]** [Entrepreneurial Entry and Business Success:The Roles of Gender, Nativity, Education, and Family Background](https://arxiv.org/abs/2611.38835)
+- **[arXiv econ.GN]** [The Macroeconomic Cost of Network Impedance](https://arxiv.org/abs/2611.39001)
+- **[arXiv econ.GN]** [United We Stand: An Emergent Wage Phillips Curve from Collective Bargaining in an Agent-Based Goodwin Model](https://arxiv.org/abs/2611.38425)
+- **[arXiv econ.GN]** [Data and Inequality](https://arxiv.org/abs/2611.39652)
+- **[arXiv econ.GN]** [Greenhouse-gas emissions and the social cost of AI queries](https://arxiv.org/abs/2611.40350)
+- **[arXiv econ.GN]** [Resource Adequacy with Renewables and Storage -- Part I: An Exact Decomposition of Loss-of-Load Hours and Expected Energy Not Served](https://arxiv.org/abs/2611.41248)
+- **[arXiv econ.GN]** [Conditions and methods for creating composite indices of sustainable and inclusive wellbeing: a critical review](https://arxiv.org/abs/2607.08153)
+- **[arXiv econ.GN]** [The Human-AI Substitution Principle: When will you be replaced by AI in your organization?](https://arxiv.org/abs/2607.20781)
+- **[arXiv cs.CY]** [Safety Benchmarks as Measurement Instruments: A Crossed Evaluation of LLM Harm Benchmarks](https://arxiv.org/abs/2611.39000)
+- **[arXiv cs.CY]** [Scarce Inputs and the Growth of Innovative Firms](https://arxiv.org/abs/2611.39222)
+- **[arXiv cs.CY]** [AI-based virtual patient interactions improve professional language proficiency in international nurses](https://arxiv.org/abs/2611.39544)
+
+### Management & Strategy
+
+- **[McKinsey Insights]** [Agentic supply chain: A new operating model for a volatile world](https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world)
+- **[McKinsey Insights]** [How federal leaders can help unlock US defense manufacturing](https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [Building the next cognitive network](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)
+- **[MIT Technology Review]** [The Download: AI’s impacts on cryptography and medicine](https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/)
+- **[MIT Technology Review]** [Securing the enterprise with AI detection and response](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/)
+- **[MIT Technology Review]** [Raising the stakes for enterprise networks with AI modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/)
+- **[MIT Technology Review]** [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [AWS launches new inference chip and agentic reasoning model](https://www.datacenterdynamics.com/en/news/aws-launches-new-inference-chip-and-agentic-reasoning-model/)
+- **[Data Center Dynamics]** [AWS launches Nvidia Vera Rubin UltraServers and instances powered by Rubin GPUs](https://www.datacenterdynamics.com/en/news/aws-launches-nvidia-vera-rubin-ultraservers-and-instances-powered-by-rubin-gpus/)
+- **[Data Center Dynamics]** [AWS to deploy two million additional Nvidia GPUs in next two years](https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/)
+- **[Data Center Dynamics]** [AtlasEdge tops out Leverkusen data center, breaks ground in Vienna](https://www.datacenterdynamics.com/en/news/atlasedge-tops-out-leverkusen-data-center-breaks-ground-in-vienna/)
+- **[Data Center Dynamics]** [Edged sees credit ratings downgraded due to challenges at Chicago data center project](https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project/)
+- **[Data Center Dynamics]** [SpainDC calls for the repeal of Spain's Data Center Decree in wake of general election](https://www.datacenterdynamics.com/en/news/spaindc-calls-for-the-repeal-of-the-data-center-decree-following-november-29/)
+- **[Data Center Dynamics]** [Moody’s: $1tn in capex for AI buildout in 2027 amid growing debt concerns](https://www.datacenterdynamics.com/en/news/moodys-1tn-in-capex-for-ai-buildout-in-2027-amid-growing-debt-concerns/)
+- **[Data Center Dynamics]** [Hut 8 to kick out American Bitcoin to accommodate $7bn lease with unnamed AI lab](https://www.datacenterdynamics.com/en/news/hut-8-to-kick-out-american-bitcoin-to-accommodate-7bn-lease-with-unnamed-ai-lab/)
+- **[Data Center Dynamics]** [Siemens teams up with Nvidia and Stulz on 100MW integrated data center blueprint for hyperscale developers](https://www.datacenterdynamics.com/en/news/siemens-teams-up-with-nvidia-and-stulz-on-100mw-integrated-data-center-blueprint-for-hyperscale-developers/)
+- **[Data Center Dynamics]** [Solo developer creates data center simulator game, DataCenter Tycoon](https://www.datacenterdynamics.com/en/news/solo-developer-creates-data-center-simulator-game-datacenter-tycoon/)
+- **[Data Center Dynamics]** [European energy firm Orrön Energy secures 2.1GW of grid connection offers for data center projects in Germany](https://www.datacenterdynamics.com/en/news/european-energy-firm-orr%C3%B6n-energy-secures-21gw-of-grid-connection-offers-for-data-center-projects-in-germany/)
+- **[Data Center Dynamics]** [Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel](https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/)
+
+---
+
 ## 2026-11-30
 
 ### Research & Working Papers
