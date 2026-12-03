@@ -9,6 +9,47 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-03
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [Socio-Governance Factors and Crop Price Volatility: Evidence from Madhya Pradesh](https://arxiv.org/abs/2612.04239)
+- **[arXiv econ.GN]** [Multilingual Content Production with AI Assistance](https://arxiv.org/abs/2612.03978)
+- **[arXiv econ.GN]** [Generative AI in Higher Education: Evidence from a Liberal Arts College](https://arxiv.org/abs/2508.00717)
+- **[arXiv econ.GN]** [Mining Meaning: Measurement Error in AI-Assisted Literature Reviews](https://arxiv.org/abs/2609.27686)
+- **[arXiv cs.CY]** [Enacted Diagnostic-Interventive Activities of Pre-Service Computer Science Teachers in a Debugging Simulation](https://arxiv.org/abs/2612.02721)
+- **[arXiv cs.CY]** [Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program](https://arxiv.org/abs/2612.02884)
+- **[arXiv cs.CY]** [Decentralized in design, concentrated in operation: Why a blockchain-based data marketplace did not become a sustained market](https://arxiv.org/abs/2612.03030)
+- **[arXiv cs.CY]** [From European AI Policy to Educational Practice: Challenges and Priorities for Generative AI in Greek Higher Education](https://arxiv.org/abs/2612.03453)
+- **[arXiv cs.CY]** [Restricted (Over)view: Audit of Google's and Bing's AI Summaries in the Context of Switzerland's "10 Million Initiative"](https://arxiv.org/abs/2612.03748)
+- **[arXiv cs.CY]** [Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks](https://arxiv.org/abs/2612.03791)
+- **[arXiv cs.CY]** [Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind](https://arxiv.org/abs/2612.04312)
+- **[arXiv cs.CY]** [Geometric Comparisons of Electoral Rules Under Feedback](https://arxiv.org/abs/2604.19985)
+
+### Management & Strategy
+
+- **[McKinsey Insights]** [The AI value gap: Adoption everywhere, value still emerging](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-ai-value-gap-adoption-everywhere-value-still-emerging)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [How renewables can work together for cheaper power](https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/)
+- **[MIT Technology Review]** [The Download: Nvidia’s chip smuggling admission and the noise hurting animals](https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Sponsored: Why "AI-ready" batteries can't be judged on runtime alone](https://www.datacenterdynamics.com/en/marketwatch/why-ai-ready-batteries-cant-be-judged-on-runtime-alone/)
+- **[Data Center Dynamics]** [Exoscale launches cloud region in Spain in partnership with Adam](https://www.datacenterdynamics.com/en/news/exoscale-opens-cloud-region-in-spain-with-1-ms-latency-in-partnership-with-adam/)
+- **[Data Center Dynamics]** [Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus](https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/)
+- **[Data Center Dynamics]** [Vertical Data announces Swedish data center sale and planned expansion into Canada](https://www.datacenterdynamics.com/en/news/vertical-data-announces-swedish-data-center-sale-and-planned-expansion-into-canada/)
+- **[Data Center Dynamics]** [Sponsored: The big data center energy debate: A balanced perspective](https://www.datacenterdynamics.com/en/opinions/the-big-data-center-energy-debate-a-balanced-perspective/)
+- **[Data Center Dynamics]** [Why better storage technology does not automatically lead to data center adoption](https://www.datacenterdynamics.com/en/opinions/why-better-storage-technology-does-not-automatically-lead-to-data-center-adoption/)
+- **[Data Center Dynamics]** [Stavian granted license to install MviSTA subsea cable in Vietnam](https://www.datacenterdynamics.com/en/news/stavian-granted-license-to-install-mvista-subsea-cable-in-vietnam/)
+- **[Data Center Dynamics]** [T5 spin-out EverOn DCS partners with Qlevr on Edge data centers across US](https://www.datacenterdynamics.com/en/news/t5-spin-out-everon-dcs-partners-with-qlevr-on-edge-data-centers-across-us/)
+- **[Data Center Dynamics]** [US data center companies struggling to fill technician vacancies - report](https://www.datacenterdynamics.com/en/news/us-data-center-companies-struggling-to-fill-technician-vacancies-report/)
+- **[Data Center Dynamics]** [ViaWest Group purchases 11MW data center in Scottsdale, Arizona](https://www.datacenterdynamics.com/en/news/viawest-group-purchases-11mw-data-center-in-scottsdale-arizona/)
+
+---
+
 ## 2026-12-02
 
 ### Research & Working Papers
