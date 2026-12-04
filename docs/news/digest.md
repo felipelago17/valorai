@@ -9,6 +9,49 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-04
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [Reducing mental-health stigma and encouraging help-seeking: A randomized online intervention in Spain](https://arxiv.org/abs/2612.05688)
+- **[arXiv econ.GN]** [From National Outcomes to Product-Level Indicators: Debiased Machine Learning with International Trade Data](https://arxiv.org/abs/2612.05850)
+- **[arXiv econ.GN]** [Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development](https://arxiv.org/abs/2612.06239)
+- **[arXiv econ.GN]** [Randomness in large language models: What researchers need to know (and report)](https://arxiv.org/abs/2607.24372)
+- **[arXiv econ.GN]** [Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United](https://arxiv.org/abs/2612.02245)
+- **[arXiv cs.CY]** [Visual-Intuition Machine Learning Pedagogy and Digital Architectural Agency: A Multi-Cohort Study with Longitudinal Institutional Records](https://arxiv.org/abs/2612.04653)
+- **[arXiv cs.CY]** [Network-First Alignment: Network Analytics and Predictive Contagion Dynamics for Selective Supervision of Coding Agents](https://arxiv.org/abs/2612.04738)
+- **[arXiv cs.CY]** [Governing model memory: the operationalisation of enforcement of the right to erasure under the GDPR](https://arxiv.org/abs/2612.05616)
+- **[arXiv cs.CY]** [Large Language Models for Computational Social Science](https://arxiv.org/abs/2612.05848)
+- **[arXiv cs.CY]** [Resume optimization with large language models disrupts candidate rankings in recruitment](https://arxiv.org/abs/2612.05930)
+- **[arXiv cs.CY]** [Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents](https://arxiv.org/abs/2612.06139)
+- **[arXiv cs.CY]** [Literature Review of Mixed Reality Research](https://arxiv.org/abs/2312.02995)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [The Download: Air-breathing satellites and AI’s drug industry takeover](https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/)
+- **[MIT Technology Review]** [Here’s how AI is hijacking the drug industry from the inside](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/)
+- **[MIT Technology Review]** [Air-breathing engines are in a race for the lowest Earth orbits](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/)
+- **[MIT Technology Review]** [Rethinking governance for AI at scale](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)
+- **[MIT Technology Review]** [Building for two complementary modes of AI work](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/)
+- **[MIT Technology Review]** [The Download: A renewables power couple and encryption alarm bells](https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center](https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/)
+- **[Data Center Dynamics]** [Vocus-occupied data center in Sydney sold to Australian real estate investor](https://www.datacenterdynamics.com/en/news/vocus-occupied-data-center-in-sydney-sold-to-australian-real-estate-investor/)
+- **[Data Center Dynamics]** [AirTrunk to invest $20bn adding 900MW of data center capacity in Japan](https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/)
+- **[Data Center Dynamics]** [Korean game publisher behind PUBG and Subnautica targets AI data center development](https://www.datacenterdynamics.com/en/news/korean-game-publisher-behind-pubg-and-subnautica-targets-ai-data-center-development/)
+- **[Data Center Dynamics]** [Panthalassa raises $250m to fund wave-powered floating data centers](https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/)
+- **[Data Center Dynamics]** [Microsoft proposes data center campus in Aurora, Colorado](https://www.datacenterdynamics.com/en/news/microsoft-proposes-data-center-campus-in-aurora-colorado/)
+- **[Data Center Dynamics]** [Spain's Supreme Court accepts SpainDC's appeals against nation's new 'Data Center Decree'](https://www.datacenterdynamics.com/en/news/the-supreme-court-grants-appeals-against-the-data-center-decree/)
+- **[Data Center Dynamics]** [Sweden's grid operator pauses large load connection decisions as data center demand surges](https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/)
+- **[Data Center Dynamics]** [Sponsored: AI agents are talking: Here’s how to listen in the right way](https://www.datacenterdynamics.com/en/marketwatch/ai-agents-are-talking-heres-how-to-listen-in-the-right-way/)
+- **[Data Center Dynamics]** [Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback](https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/)
+- **[Data Center Dynamics]** [Munters acquires chiller optimization software provider Exergenics](https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/)
+- **[Data Center Dynamics]** [Sponsored: Cooling strategies for next-generation data centers](https://www.datacenterdynamics.com/en/opinions/cooling-strategies-for-next-generation-data-centers-lessons-from-pulp-fiction-not-just-a-mcguffin-anymore-by-jerrod-sieverding-president-data-power-technology-group/)
+
+---
+
 ## 2026-12-03
 
 ### Research & Working Papers
