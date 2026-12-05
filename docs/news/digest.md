@@ -9,6 +9,22 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-05
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan](https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/)
+- **[Data Center Dynamics]** [Sponsored: The progression of power](https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/)
+- **[Data Center Dynamics]** [Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report](https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/)
+- **[Data Center Dynamics]** [ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas](https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas/)
+- **[Data Center Dynamics]** [Fluidstack files for two data center buildings in Cameron County, Texas](https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/)
+- **[Data Center Dynamics]** [Microsoft and Adani Group partner on data center in Dholera, India](https://www.datacenterdynamics.com/en/news/microsoft-and-adani-group-partner-on-data-center-in-dholera-india/)
+- **[Data Center Dynamics]** [Google acquires property for data center project in Rincon, Georgia](https://www.datacenterdynamics.com/en/news/google-acquires-property-for-data-center-project-in-rincon-georgia/)
+- **[Data Center Dynamics]** [AWS reduces data center development timeline to 12 months](https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/)
+- **[Data Center Dynamics]** [Quantum fridge maker Bluefors raises €1.1bn](https://www.datacenterdynamics.com/en/news/bluefors-quantum-computing-cryogenic-fridge-funding/)
+
+---
+
 ## 2026-12-04
 
 ### Research & Working Papers
