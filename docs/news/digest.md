@@ -9,6 +9,15 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-06
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Why every CFO in the data center industry is suddenly worried about energy](https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/)
+- **[Data Center Dynamics]** [Sponsored: Thermal triage: Not every watt needs intensive care](https://www.datacenterdynamics.com/en/opinions/thermal-triage-not-every-watt-needs-intensive-care/)
+
+---
+
 ## 2026-12-05
 
 ### Energy & Infrastructure Cost
