@@ -9,6 +9,53 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-07
+
+### Research & Working Papers
+
+- **[NBER Working Papers]** [The Innovation Engel Curve -- by Vasco M. Carvalho, Nir Jaimovich, Sergio Rebelo](https://www.nber.org/papers/w35995#fromrss)
+- **[NBER Working Papers]** [Misallocation in Differentiated Product Markets: Evidence from Collusion under Uniform Pricing -- by Daniel V. Chaves, Robert Clark, Marco Duarte, Jean-François Houde](https://www.nber.org/papers/w36086#fromrss)
+- **[NBER Working Papers]** [Structural Macroeconomics with AI Agents -- by Antonio Coppola, Andreas Schaab](https://www.nber.org/papers/w36089#fromrss)
+- **[NBER Working Papers]** [Equality of Opportunity vs Equality of Outcomes: A Theory of Optimal Predistribution -- by Raj Chetty, Henrik Kleven, Damián Vergara, Danny Yagan](https://www.nber.org/papers/w36090#fromrss)
+- **[NBER Working Papers]** [Do Information Sharing Platforms Facilitate Coordination? Evidence from the Collapse of a Cartel -- by Robert Clark, Jean-François Houde](https://www.nber.org/papers/w36092#fromrss)
+- **[NBER Working Papers]** [The Rise of the Contract Workforce in U.S. Manufacturing -- by Matthew Dey, Susan N. Houseman](https://www.nber.org/papers/w36093#fromrss)
+- **[NBER Working Papers]** [Skills That Pay: The Differential Returns to Academic Achievement -- by Cameron Conrad, Nolan G. Pope, George W. Zuo](https://www.nber.org/papers/w36095#fromrss)
+- **[NBER Working Papers]** [The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S. -- by Tomas J. Philipson, Deyu Zhang, Shumaila Abbasi, Qi Zhao, Katherine J. Kosch, Manish Mittal](https://www.nber.org/papers/w36097#fromrss)
+- **[NBER Working Papers]** [Do Firm Effects Add Up? -- by Xun Huang, Thibaut Lamadon, Magne Mogstad, Daniel Wilhelm, Azeem Shaikh](https://www.nber.org/papers/w36098#fromrss)
+- **[NBER Working Papers]** [Social Security Math and Modeling: A Primer for Economists -- by Kent Smetters](https://www.nber.org/papers/w36100#fromrss)
+- **[NBER Working Papers]** [Pricing the Graduate Ladder: Years, Degrees, and the Measured Return to Education -- by Sarah Turner](https://www.nber.org/papers/w36101#fromrss)
+- **[NBER Working Papers]** [The Returns to College(s): Evaluating College Value-Added -- by Jack Mountjoy, Brent R. Hickman](https://www.nber.org/papers/w36107#fromrss)
+
+### Management & Strategy
+
+- **[McKinsey Insights]** [Mastering the high-stakes art of pharma production ramp-ups](https://www.mckinsey.com/capabilities/operations/our-insights/mastering-the-high-stakes-art-of-pharma-production-ramp-ups)
+- **[McKinsey Insights]** [‘Guardrails before scale’ key to speed in agentic software development](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development)
+- **[McKinsey Insights]** [The new CPG growth equation: Global scale, local relevance](https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/the-new-cpg-growth-equation-global-scale-local-relevance)
+- **[McKinsey Insights]** [Fit for the race: The anatomy of an AI-native organization](https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)
+- **[MIT Technology Review]** [The Download: OpenAI’s chief scientist has an AI slowdown plan](https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/)
+- **[MIT Technology Review]** [OpenAI’s chief scientist: “We must establish a stopping point”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Building the intelligent data center](https://www.datacenterdynamics.com/en/whitepapers/building-the-intelligent-data-center/)
+- **[Data Center Dynamics]** [An introduction to 800VDC in the data center](https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center/)
+- **[Data Center Dynamics]** [Total data center integrity in the AI era](https://www.datacenterdynamics.com/en/opinions/total-data-center-integrity-in-the-ai-era/)
+- **[Data Center Dynamics]** [Solidigm cancels planned $45bn memory chip fab in Marcy, New York](https://www.datacenterdynamics.com/en/news/solidigm-cancels-planned-45bn-memory-chip-fab-in-marcy-new-york/)
+- **[Data Center Dynamics]** [NTT Data turns to debt and equity markets to fund data center projects](https://www.datacenterdynamics.com/en/news/ntt-data-data-center-financing-debt-equity/)
+- **[Data Center Dynamics]** [Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US](https://www.datacenterdynamics.com/en/news/anthropic-is-recruiting-data-center-community-engagement-managers-across-australia-canada-and-the-us/)
+- **[Data Center Dynamics]** [Sponsored: Steam power reliably supports data center power needs](https://www.datacenterdynamics.com/en/opinions/steam-power-reliably-supports-data-center-power-needs/)
+- **[Data Center Dynamics]** [Koç to acquire majority stake in data center cooling company Güntner](https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/)
+- **[Data Center Dynamics]** [Nebius adds ex-Vantage duo to data center leadership team](https://www.datacenterdynamics.com/en/news/nebius-adds-ex-vantage-duo-to-data-center-leadership-team/)
+- **[Data Center Dynamics]** [Norwegian state administrator voids planning permit for GreenScale's €2.4bn Tonstad data center](https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/)
+- **[Data Center Dynamics]** [Core AI Holdings forms JV with Radiant Space on plasma powered orbital data centers](https://www.datacenterdynamics.com/en/news/core-ai-holdings-forms-jv-with-radiant-space-on-plasma-powered-orbital-data-centers/)
+- **[Data Center Dynamics]** [Oxbridge Re targets 30MW of US data center power capacity in 2027](https://www.datacenterdynamics.com/en/news/oxbridge-re-targets-30mw-of-us-data-center-power-capacity-in-2027/)
+
+---
+
 ## 2026-12-06
 
 ### Energy & Infrastructure Cost
