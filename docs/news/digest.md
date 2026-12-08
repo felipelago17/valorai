@@ -9,6 +9,38 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-08
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [Salary Expectations in Academia: A Large-Scale Study of Gender Differences](https://arxiv.org/abs/2612.07997)
+- **[arXiv econ.GN]** [Model Edge or Model Miscalibration? A Prospective Test on Polymarket Tennis](https://arxiv.org/abs/2612.08019)
+- **[arXiv econ.GN]** [Profitability Persistence and Accounting Information in Chinese Firms](https://arxiv.org/abs/2612.08059)
+- **[arXiv econ.GN]** [Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026](https://arxiv.org/abs/2612.08082)
+- **[arXiv econ.GN]** [Access to Food Retail and Food Service across Japan's Municipalities](https://arxiv.org/abs/2612.08097)
+- **[arXiv econ.GN]** [Does world economic growth add wealth? A ledger of the market, nature, the future and knowledge](https://arxiv.org/abs/2612.09593)
+- **[arXiv econ.GN]** [Text, Not Demand: Why Market Size Does Not Steer AI Progress across Languages](https://arxiv.org/abs/2612.09717)
+- **[arXiv econ.GN]** [Decoding Collaboration: An Open-Source Tool for Identifying Contributing Members in Student Groups](https://arxiv.org/abs/2612.09753)
+- **[arXiv econ.GN]** [Whose Threshold? Ambiguity Aversion, Medical Testing, and Preventive Care under Health Insurance](https://arxiv.org/abs/2612.10970)
+- **[arXiv econ.GN]** [Who Bears the Markdown?](https://arxiv.org/abs/2612.11213)
+- **[arXiv econ.GN]** [Exposed does not mean hosed: understanding AI potential at work](https://arxiv.org/abs/2612.11288)
+- **[arXiv econ.GN]** [Measuring Change in Income Inequality: An Axiomatic Approach with Applications to Europe and USA](https://arxiv.org/abs/2612.11318)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center](https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/)
+- **[Data Center Dynamics]** [Scala Data Centers to host Cerebras infrastructure in Brazil](https://www.datacenterdynamics.com/en/news/scala-data-centers-to-host-cerebras-infrastructure-in-brazil/)
+- **[Data Center Dynamics]** [Sponsored: Why your liquid cooling investment needs dedicated power protection](https://www.datacenterdynamics.com/en/opinions/why-your-liquid-cooling-investment-needs-dedicated-power-protection/)
+- **[Data Center Dynamics]** [State of Florida contracts Lonestar for orbital data storage pilot](https://www.datacenterdynamics.com/en/news/florida-contracts-lonestar-for-taxpayer-funded-orbital-data-storage-pilot/)
+- **[Data Center Dynamics]** [Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector](https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector/)
+- **[Data Center Dynamics]** [Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas](https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/)
+- **[Data Center Dynamics]** [Confident but wrong](https://www.datacenterdynamics.com/en/whitepapers/confident-but-wrong/)
+- **[Data Center Dynamics]** [DayOne plans €5bn data center near former coal power station in Portugal](https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal/)
+- **[Data Center Dynamics]** [ERCOT asks Texas data centers to voluntarily disclose energy and water use ahead of 2027 legislative session](https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session/)
+- **[Data Center Dynamics]** [Sponsored: Can AI make data center cooling autonomous – without compromising reliability?](https://www.datacenterdynamics.com/en/marketwatch/can-ai-make-data-center-cooling-autonomous-without-compromising-reliability/)
+
+---
+
 ## 2026-12-07
 
 ### Research & Working Papers
