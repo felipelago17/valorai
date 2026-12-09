@@ -9,6 +9,52 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-09
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy](https://arxiv.org/abs/2612.13560)
+- **[arXiv econ.GN]** [Testing the Thermodynamics of Order-Book Economies](https://arxiv.org/abs/2612.11721)
+- **[arXiv econ.GN]** [Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?](https://arxiv.org/abs/2612.11774)
+- **[arXiv econ.GN]** [Should I State or Should I Show? Aligning AI with Human Preferences](https://arxiv.org/abs/2603.29317)
+- **[arXiv cs.CY]** [AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation](https://arxiv.org/abs/2612.11930)
+- **[arXiv cs.CY]** [AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities](https://arxiv.org/abs/2612.12012)
+- **[arXiv cs.CY]** [Accelerating night light from data centers reaches millions of residents](https://arxiv.org/abs/2612.12527)
+- **[arXiv cs.CY]** [Reimagining National Entrance Examinations: A Technology-Based Architecture for Secure, Fair and Resilient Examinations](https://arxiv.org/abs/2612.12534)
+- **[arXiv cs.CY]** [Ideation Before Articulation: Generative AI, Gatekeeping, and Freedom of Expression](https://arxiv.org/abs/2612.13094)
+- **[arXiv cs.CY]** [A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt](https://arxiv.org/abs/2612.05667)
+- **[arXiv cs.CY]** [From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations](https://arxiv.org/abs/2612.12036)
+- **[arXiv cs.CY]** [Behavior-Informed Student Modeling in Programming Practice](https://arxiv.org/abs/2612.12297)
+
+### Management & Strategy
+
+- **[McKinsey Insights]** [The next phase of AI infrastructure](https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-next-phase-of-ai-infrastructure)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [A landmark report forecast AI doom by 2030. We checked if it’s on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)
+- **[MIT Technology Review]** [Fraud prevention as a catalyst for growth](https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/)
+- **[MIT Technology Review]** [The Download: AI maps the world, and reverse game theory](https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/)
+- **[MIT Technology Review]** [The creator of Pokémon Go has built an AI model that mirrors the real world](https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/)
+- **[MIT Technology Review]** [The Download: The retro tech revival and AI’s communication problem](https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Data Center Coalition adds community conditions for membership](https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/)
+- **[Data Center Dynamics]** [Bulk Infrastructure selected as data center provider for Norwegian Tax Administration](https://www.datacenterdynamics.com/en/news/bulk-infrastructure-selected-as-data-center-provider-for-norwegian-tax-administration/)
+- **[Data Center Dynamics]** [Primary Digital Infrastructure sells Lambda-leased Missouri data center campus to new AI investment firm Numerios.AI](https://www.datacenterdynamics.com/en/news/primary-digital-infrastructure-sells-lambda-leased-missouri-data-center-campus-to-new-ai-investment-firm-numeriosai/)
+- **[Data Center Dynamics]** [India’s data center boom – the new driving force for innovation](https://www.datacenterdynamics.com/en/opinions/indias-data-center-boom-the-new-driving-force-for-innovation/)
+- **[Data Center Dynamics]** [Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam](https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam/)
+- **[Data Center Dynamics]** [Alatyr plans first data center in space by 2030](https://www.datacenterdynamics.com/en/news/alatyr-plans-first-data-center-in-space-by-2030/)
+- **[Data Center Dynamics]** [China Telecom launches Hong Kong data center](https://www.datacenterdynamics.com/en/news/china-telecom-launches-hong-kong-data-center/)
+- **[Data Center Dynamics]** [Hitachi Energy signs MoU with EcoDataCenter on sustainable data center power infrastructure](https://www.datacenterdynamics.com/en/news/hitachi-energy-signs-mou-with-ecodatacenter-on-sustainable-data-center-power-infrastructure/)
+- **[Data Center Dynamics]** [TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI](https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/)
+- **[Data Center Dynamics]** [Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand](https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/)
+- **[Data Center Dynamics]** [Plans progress for 1GW AI data center campus in Southern Italy](https://www.datacenterdynamics.com/en/news/plans-progress-for-1gw-ai-data-center-campus-in-southern-italy/)
+- **[Data Center Dynamics]** [Viettel launches two data centers in Vietnam, signs MoU for sovereign AI deployment](https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment/)
+
+---
+
 ## 2026-12-08
 
 ### Research & Working Papers
