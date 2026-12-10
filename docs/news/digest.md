@@ -9,6 +9,51 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-10
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [Determinants of Wealth Inequality in the Game of Diplomacy: An economic and computational perspective](https://arxiv.org/abs/2612.13711)
+- **[arXiv econ.GN]** [Structural Macroeconomics with AI Agents](https://arxiv.org/abs/2612.14106)
+- **[arXiv econ.GN]** [Who is using AI to code? Global diffusion and impact of generative AI](https://arxiv.org/abs/2506.08945)
+- **[arXiv econ.GN]** [Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs](https://arxiv.org/abs/2612.15240)
+- **[arXiv econ.GN]** [Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play](https://arxiv.org/abs/2612.15329)
+- **[arXiv cs.CY]** [Benchmarking synthetic tabular data generators for structural coherence of behavioral and educational datasets](https://arxiv.org/abs/2612.13735)
+- **[arXiv cs.CY]** [The Kate Chopin experiment: comparing generative AI and human creative writing fictional narrative processes](https://arxiv.org/abs/2612.13802)
+- **[arXiv cs.CY]** [Agreement and Run-to-Run Stability of LLM-Generated Programming Skill Profiles: An Exploratory Study](https://arxiv.org/abs/2612.13930)
+- **[arXiv cs.CY]** [Automated Rubric-Based Grading of Handwritten Programming Examinations with Multimodal LLMs](https://arxiv.org/abs/2612.13946)
+- **[arXiv cs.CY]** [Post-quantum cryptography (PQC) in higher education: quantum security awareness, threat perception and anxiety among campus IT and cybersecurity leaders](https://arxiv.org/abs/2612.14013)
+- **[arXiv cs.CY]** [Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis](https://arxiv.org/abs/2612.14118)
+- **[arXiv cs.CY]** [How blind is blind review? Evaluating techniques for deanonymizing reviews](https://arxiv.org/abs/2612.15282)
+
+### Management & Strategy
+
+- **[McKinsey Insights]** [Business value and disruption from AI](https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai)
+- **[McKinsey Insights]** [The future of marketing: Unlocking enterprise growth with AI](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai)
+- **[McKinsey Insights]** [Why OpenAI’s chief economist is bullish on humans](https://www.mckinsey.com/capabilities/quantumblack/our-insights/why-openais-chief-economist-is-bullish-on-humans)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [The Download: An AI doomsday forecast and the end of gas stations](https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/)
+- **[MIT Technology Review]** [Roundtables: What’s Working, What’s Changing, What’s Next in 2027](https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [EdgeConneX plans Finnish data center campus in Vaasa](https://www.datacenterdynamics.com/en/news/edgeconnex-plans-finnish-data-center-campus-in-vaasa/)
+- **[Data Center Dynamics]** [Scotland opens consultation on rules to limit large-scale data centers](https://www.datacenterdynamics.com/en/news/scotland-opens-consultation-on-rules-to-limit-large-scale-data-centers/)
+- **[Data Center Dynamics]** [AirJoule installs waste heat-to-water system at Data4 data center near Paris](https://www.datacenterdynamics.com/en/news/airjoule-installs-waste-heat-to-water-system-at-data4-data-center-near-paris/)
+- **[Data Center Dynamics]** [Municipal authorities in Gießen, Germany, announce plans for data center land sale](https://www.datacenterdynamics.com/en/news/municipal-authorities-in-gie%C3%9Fen-germany-announce-plans-for-data-center-land-sale/)
+- **[Data Center Dynamics]** [AMD reshuffles leadership, elevates ROCm lead Anush while McNamara gets data center nod](https://www.datacenterdynamics.com/en/news/amd-reshuffles-leadership-elevates-rocm-lead-anush-while-mcnamara-gets-data-center-nod/)
+- **[Data Center Dynamics]** [Nscale to develop data center project at North Sea Energy Park in Norway](https://www.datacenterdynamics.com/en/news/nscale-to-develop-data-center-project-at-north-sea-energy-park-in-norway/)
+- **[Data Center Dynamics]** [OpenAI: Average ChatGPT query consumes 2.9 watt-hours of electricity and 0.91 milliliters of water](https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/)
+- **[Data Center Dynamics]** [GoMining pays $7m for 17MW Texas data center](https://www.datacenterdynamics.com/en/news/gomining-pays-7m-for-17mw-texas-data-center/)
+- **[Data Center Dynamics]** [Giga Energy raises $465m to scale manufacturing of factory built AI data center portfolio](https://www.datacenterdynamics.com/en/news/giga-energy-raises-465m-to-scale-manufacturing-of-factory-built-ai-data-center-portfolio/)
+- **[Data Center Dynamics]** [Ofgem: UK data center queue totals 75.8GW, with only 1.7GW under construction](https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/)
+- **[Data Center Dynamics]** [Nscale and Anyscale end acquisition talks, construction paused at Anthropic Monarch campus](https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/)
+- **[Data Center Dynamics]** [Meta vows off NDAs for data center projects](https://www.datacenterdynamics.com/en/news/meta-vows-off-ndas-for-data-center-projects/)
+
+---
+
 ## 2026-12-09
 
 ### Research & Working Papers
