@@ -9,6 +9,50 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-11
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [Portfolio Selection Forecasts Are a Belle Art, Not Economics or Finance](https://arxiv.org/abs/2612.15702)
+- **[arXiv econ.GN]** [Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium](https://arxiv.org/abs/2612.15847)
+- **[arXiv econ.GN]** [Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes](https://arxiv.org/abs/2612.16805)
+- **[arXiv econ.GN]** [Transaction Fragmentation and Pricing-Regime Choice in Cocoa Procurement: A Theoretical Analysis of Processing-Time Constraints](https://arxiv.org/abs/2612.16857)
+- **[arXiv econ.GN]** [Privacy, Informed Consent and the Demand for Anonymisation of Smart Meter Data](https://arxiv.org/abs/2509.00101)
+- **[arXiv econ.GN]** [A Consolidated Cost-Latency Decision Framework for LLM Deployments](https://arxiv.org/abs/2612.15495)
+- **[arXiv econ.GN]** [Does Artificial Intelligence Reduce Investor Disagreement? Evidence from Human-AI Interactions Data](https://arxiv.org/abs/2612.15547)
+- **[arXiv econ.GN]** [FarmDirect: Data-driven pricing and risk-adjusted allocation for Ghanaian tomato markets](https://arxiv.org/abs/2612.15565)
+- **[arXiv econ.GN]** [Stochastic Optimal Control with Measurable Coefficients and Applications](https://arxiv.org/abs/2502.02352)
+- **[arXiv cs.CY]** [Caught on Camera: Toward Evaluating and Defending On-screen Deepfakes With Mobile and Wearable Camera Devices](https://arxiv.org/abs/2612.15512)
+- **[arXiv cs.CY]** [Learning Analytics and Student Success: A Framework for Identifying Engagement Profiles](https://arxiv.org/abs/2612.15516)
+- **[arXiv cs.CY]** [Intercept Shift, Not Loading Drift: A Pre-Registered Decomposition of Deny-Feelings Effects on Functional AI-Wellbeing Metrics](https://arxiv.org/abs/2612.15524)
+
+### Management & Strategy
+
+- **[McKinsey Insights]** [AI’s next power play: Perspectives on the future of AI infrastructure](https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructure)
+- **[McKinsey Insights]** [Scaling agentic AI across the healthcare revenue cycle](https://www.mckinsey.com/industries/healthcare/our-insights/scaling-agentic-ai-across-the-healthcare-revenue-cycle)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [Why dim software factories are the way forward](https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/)
+- **[MIT Technology Review]** [The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/)
+- **[MIT Technology Review]** [Four not-quite-breakthroughs that will shape 2027](https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/)
+- **[MIT Technology Review]** [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Sea gets approval for 40MW data center in Singapore](https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/)
+- **[Data Center Dynamics]** [Data center project in Reșița, Romania, canceled](https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/)
+- **[Data Center Dynamics]** [CoreWeave plans 192.5MW data center in Indiantown, Florida](https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/)
+- **[Data Center Dynamics]** [ERCOT projects Texas power demand could double by 2032, driven by data centers](https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/)
+- **[Data Center Dynamics]** [Nvidia to stop selling GPUs to some "regional cloud providers," will instead supply "integrated computer systems"](https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/)
+- **[Data Center Dynamics]** [Sponsored: Rear-door heat exchangers explained: Cooling capacity, applications, and key considerations](https://www.datacenterdynamics.com/en/opinions/rear-door-heat-exchangers-explained-cooling-capacity-applications-and-key-considerations/)
+- **[Data Center Dynamics]** [Digital Realty breaks ground on Cyberjaya data center](https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/)
+- **[Data Center Dynamics]** [Vantage sells Jo'burg data center to African Infrastructure Investment Managers](https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers/)
+- **[Data Center Dynamics]** [New South Wales finalizes rules requiring large data centers to match demand with new renewables and storage](https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/)
+- **[Data Center Dynamics]** [AWS buys 150 acres for data center project in Aurora, Colorado](https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/)
+
+---
+
 ## 2026-12-10
 
 ### Research & Working Papers
