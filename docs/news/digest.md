@@ -9,6 +9,14 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-12
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027](https://www.datacenterdynamics.com/en/opinions/the-cooling-question-is-settled-five-predictions-for-ai-data-centers-in-2027/)
+
+---
+
 ## 2026-12-11
 
 ### Research & Working Papers
