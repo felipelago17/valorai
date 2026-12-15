@@ -1,4 +1,299 @@
 {
-  "date": "2026-12-13",
-  "items": []
+  "date": "2026-12-15",
+  "items": [
+    {
+      "title": "FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma",
+      "url": "https://arxiv.org/abs/2612.18072",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Workplace Injury Risk and the Gender Wage Gap",
+      "url": "https://arxiv.org/abs/2612.18808",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "From Prompt to Portfolio: Generative AI and Retail Investment",
+      "url": "https://arxiv.org/abs/2612.17424",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation",
+      "url": "https://arxiv.org/abs/2612.17438",
+      "source": "arXiv econ.GN",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Generated Data, Real Consequences: Why LLMs Are Inappropriate for Development Aid Targeting",
+      "url": "https://arxiv.org/abs/2612.17356",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "A mathematical treatment of idea prioritisation methods",
+      "url": "https://arxiv.org/abs/2612.17361",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Rethinking Content Moderation via Severity-Aware Ranking",
+      "url": "https://arxiv.org/abs/2612.17365",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Large-Scale Adoption of Robot Tutors in the Classroom",
+      "url": "https://arxiv.org/abs/2612.17373",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Inverse Student Simulation for Validating Structured Student-State Representations",
+      "url": "https://arxiv.org/abs/2612.17374",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "A Qualitative Study of Ethical Practices in Production Machine Learning Systems",
+      "url": "https://arxiv.org/abs/2612.17391",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "From Bottleneck to Resolution: A Cross-Cultural Study of Behavioral Competency in Software Engineering Students",
+      "url": "https://arxiv.org/abs/2612.17413",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "The Scaffold-Adoption Paradox: A Design-Based Research Study of Self-regulated Learning Tool in Higher Education",
+      "url": "https://arxiv.org/abs/2612.17414",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Learning from Psychology to Understand AI Agent Civilizations",
+      "url": "https://arxiv.org/abs/2612.17437",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Operational Utility of OFIQ in Airport Face Matching Workflows",
+      "url": "https://arxiv.org/abs/2612.17443",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Classifying and Explaining Treatment Access for Children with Visual Disability in India: A Machine Learning and Fairness Auditing Study",
+      "url": "https://arxiv.org/abs/2612.17455",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "HPV vaccine hesitancy in Reddit discussions before, during, and after the COVID-19 pandemic: An analysis using large language models",
+      "url": "https://arxiv.org/abs/2612.17620",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Towards Fully Automated Peer Review? Evidence from ICLR 2026 on How LLM Use Is Reshaping the Knowledge Politics of Peer Review Processes",
+      "url": "https://arxiv.org/abs/2612.18410",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Co-Creating Responsible AI for Public Safety: A Mixed-Method Approach Toward Understanding Stakeholder Perceptions",
+      "url": "https://arxiv.org/abs/2612.18624",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Animarium: an open, reproducible pipeline for synthetic populations of Italian cities --- from ISTAT sources to open data",
+      "url": "https://arxiv.org/abs/2612.17351",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Mental Health Behavior Report",
+      "url": "https://arxiv.org/abs/2612.17403",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "BIAS-LL: Understanding Bias in Legal Natural Language Processing",
+      "url": "https://arxiv.org/abs/2612.17473",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "The Agreement Trap in Human-AI Decision-Making",
+      "url": "https://arxiv.org/abs/2612.17588",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Transformer-in-Paper and The Next Word Lab: An open hands-on resource for language-model literacy",
+      "url": "https://arxiv.org/abs/2612.17593",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "url": "https://arxiv.org/abs/2612.17741",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists",
+      "url": "https://arxiv.org/abs/2612.17801",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Context-Guided Churn Prediction: Explainable Farmer Engagement in Agricultural Chatbots",
+      "url": "https://arxiv.org/abs/2612.18038",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements",
+      "url": "https://arxiv.org/abs/2612.18116",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "User Satisfaction with a Production-Grade Generative AI Copilot in Well Construction: Evidence from a PLS-SEM Field Study",
+      "url": "https://arxiv.org/abs/2612.18750",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "A LLM-Driven Multi-Agent System for Professional Development of Mathematics Teachers",
+      "url": "https://arxiv.org/abs/2507.05292",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Beware of GeeksBearing Gifts: Building True EU Frontier AI Sovereignty",
+      "url": "https://arxiv.org/abs/2606.07536",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "The Personality Illusion: Revealing Dissociation Between Self-Reports & Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2509.03730",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Context-Aware Detection and Victim-Centered Response Generation for Online Harassment in Private Messaging",
+      "url": "https://arxiv.org/abs/2512.14700",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "Uncertainty-Aware Estimation of Mis/Disinformation Prevalence on Social Media",
+      "url": "https://arxiv.org/abs/2603.11058",
+      "source": "arXiv cs.CY",
+      "category": "Research & Working Papers"
+    },
+    {
+      "title": "AI in the Australian for-purpose sector: How to pilot safely",
+      "url": "https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely",
+      "source": "McKinsey Insights",
+      "category": "Management & Strategy"
+    },
+    {
+      "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
+      "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+      "source": "McKinsey Insights",
+      "category": "Management & Strategy"
+    },
+    {
+      "title": "A new way to forecast and shape the future",
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future",
+      "source": "McKinsey Insights",
+      "category": "Management & Strategy"
+    },
+    {
+      "title": "How Visma is building a software business for the AI era",
+      "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era",
+      "source": "McKinsey Insights",
+      "category": "Management & Strategy"
+    },
+    {
+      "title": "Brian G. Donley, MD, on inspiring purpose and embracing innovation",
+      "url": "https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation",
+      "source": "McKinsey Insights",
+      "category": "Management & Strategy"
+    },
+    {
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review",
+      "category": "Industry & Market"
+    },
+    {
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "source": "MIT Technology Review",
+      "category": "Industry & Market"
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review",
+      "category": "Industry & Market"
+    },
+    {
+      "title": "Space compute for who?",
+      "url": "https://www.datacenterdynamics.com/en/analysis/space-compute-for-who/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Soluna and Applied Digital close JV for Project Dorothy 3 data center in Texas",
+      "url": "https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Stack Infrastructure and OpenAI consider data center in Watford, UK",
+      "url": "https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Republican senator proposes one-year moratorium on AI data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/republican-senator-proposes-one-year-moratorium-on-ai-data-centers/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas",
+      "url": "https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "GreenOak acquires Goldacre's data center development site in London - report",
+      "url": "https://www.datacenterdynamics.com/en/news/greenoak-acquires-goldacres-data-center-development-site-in-london-report/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Malaysia introduces new data center regulations including higher grid connection charges",
+      "url": "https://www.datacenterdynamics.com/en/news/malaysia-introduces-new-data-center-regulations-including-higher-grid-connection-charges/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "EverWind taps Hypertec to build phase one of Point Tupper data center in Nova Scotia",
+      "url": "https://www.datacenterdynamics.com/en/news/everwind-taps-hypertec-to-build-phase-one-of-point-tupper-data-center-in-nova-scotia/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    }
+  ]
 }

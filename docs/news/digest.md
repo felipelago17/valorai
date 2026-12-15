@@ -9,6 +9,50 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-15
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma](https://arxiv.org/abs/2612.18072)
+- **[arXiv econ.GN]** [Workplace Injury Risk and the Gender Wage Gap](https://arxiv.org/abs/2612.18808)
+- **[arXiv econ.GN]** [From Prompt to Portfolio: Generative AI and Retail Investment](https://arxiv.org/abs/2612.17424)
+- **[arXiv econ.GN]** [The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation](https://arxiv.org/abs/2612.17438)
+- **[arXiv cs.CY]** [Generated Data, Real Consequences: Why LLMs Are Inappropriate for Development Aid Targeting](https://arxiv.org/abs/2612.17356)
+- **[arXiv cs.CY]** [A mathematical treatment of idea prioritisation methods](https://arxiv.org/abs/2612.17361)
+- **[arXiv cs.CY]** [Rethinking Content Moderation via Severity-Aware Ranking](https://arxiv.org/abs/2612.17365)
+- **[arXiv cs.CY]** [Large-Scale Adoption of Robot Tutors in the Classroom](https://arxiv.org/abs/2612.17373)
+- **[arXiv cs.CY]** [Inverse Student Simulation for Validating Structured Student-State Representations](https://arxiv.org/abs/2612.17374)
+- **[arXiv cs.CY]** [A Qualitative Study of Ethical Practices in Production Machine Learning Systems](https://arxiv.org/abs/2612.17391)
+- **[arXiv cs.CY]** [From Bottleneck to Resolution: A Cross-Cultural Study of Behavioral Competency in Software Engineering Students](https://arxiv.org/abs/2612.17413)
+- **[arXiv cs.CY]** [The Scaffold-Adoption Paradox: A Design-Based Research Study of Self-regulated Learning Tool in Higher Education](https://arxiv.org/abs/2612.17414)
+
+### Management & Strategy
+
+- **[McKinsey Insights]** [AI in the Australian for-purpose sector: How to pilot safely](https://www.mckinsey.com/au/our-insights/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely)
+- **[McKinsey Insights]** [State of Customer Care 2027: Leaders pull ahead in race to agentic value](https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value)
+- **[McKinsey Insights]** [A new way to forecast and shape the future](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/a-new-way-to-forecast-and-shape-the-future)
+- **[McKinsey Insights]** [How Visma is building a software business for the AI era](https://www.mckinsey.com/capabilities/m-and-a/our-insights/how-visma-is-building-a-software-business-for-the-ai-era)
+- **[McKinsey Insights]** [Brian G. Donley, MD, on inspiring purpose and embracing innovation](https://www.mckinsey.com/industries/healthcare/our-insights/brian-g-donley-md-on-inspiring-purpose-and-embracing-innovation)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [The AI clone economy](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/)
+- **[MIT Technology Review]** [The Download: AI clones of doctors and not-quite-breakthroughs](https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/)
+- **[MIT Technology Review]** [Doctors are getting paid $500 an hour to create AI clones of themselves](https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Space compute for who?](https://www.datacenterdynamics.com/en/analysis/space-compute-for-who/)
+- **[Data Center Dynamics]** [Soluna and Applied Digital close JV for Project Dorothy 3 data center in Texas](https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/)
+- **[Data Center Dynamics]** [Stack Infrastructure and OpenAI consider data center in Watford, UK](https://www.datacenterdynamics.com/en/news/stack-infrastructure-and-openai-consider-data-center-in-watford-uk/)
+- **[Data Center Dynamics]** [Republican senator proposes one-year moratorium on AI data centers](https://www.datacenterdynamics.com/en/news/republican-senator-proposes-one-year-moratorium-on-ai-data-centers/)
+- **[Data Center Dynamics]** [PUCT signs off on 1.2GW AWS power deal at Vistra's Comanche Peak nuclear plant in Texas](https://www.datacenterdynamics.com/en/news/puct-signs-off-on-12gw-aws-power-deal-at-vistras-comanche-peak-nuclear-plant-in-texas/)
+- **[Data Center Dynamics]** [GreenOak acquires Goldacre's data center development site in London - report](https://www.datacenterdynamics.com/en/news/greenoak-acquires-goldacres-data-center-development-site-in-london-report/)
+- **[Data Center Dynamics]** [Malaysia introduces new data center regulations including higher grid connection charges](https://www.datacenterdynamics.com/en/news/malaysia-introduces-new-data-center-regulations-including-higher-grid-connection-charges/)
+- **[Data Center Dynamics]** [EverWind taps Hypertec to build phase one of Point Tupper data center in Nova Scotia](https://www.datacenterdynamics.com/en/news/everwind-taps-hypertec-to-build-phase-one-of-point-tupper-data-center-in-nova-scotia/)
+
+---
+
 ## 2026-12-13
 
 *No new relevant items retrieved today.*
