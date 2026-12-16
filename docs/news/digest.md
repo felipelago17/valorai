@@ -13,44 +13,41 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 
 ### Research & Working Papers
 
-- **[arXiv econ.GN]** [The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact](https://arxiv.org/abs/2612.19340)
-- **[arXiv econ.GN]** [Dividing the Rents](https://arxiv.org/abs/2612.21356)
-- **[arXiv econ.GN]** [What Is a New Model Worth? Testing the Valuation of New Goods in the Market for Language-Model Inference](https://arxiv.org/abs/2612.22049)
-- **[arXiv econ.GN]** [Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal](https://arxiv.org/abs/2612.19432)
-- **[arXiv econ.GN]** [Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France](https://arxiv.org/abs/2612.22804)
-- **[arXiv econ.GN]** [When Experimental Economics Meets Large Language Models: Evidence-based Tactics](https://arxiv.org/abs/2505.21371)
-- **[arXiv econ.GN]** [The Dispossessed: Land Acquisitions and Dissent against the State in Africa](https://arxiv.org/abs/2606.09642)
-- **[arXiv econ.GN]** [Learning to Adopt Generative AI](https://arxiv.org/abs/2410.19806)
-- **[arXiv econ.GN]** [Connecting the Spatially Resolved Food System from Photosynthesis to Metabolism](https://arxiv.org/abs/2412.10421)
-- **[arXiv cs.CY]** [Intelligent Feedback for Individualized Introductory Programming Exercises](https://arxiv.org/abs/2612.19867)
-- **[arXiv cs.CY]** [Is it "the student" or "the misconception"? Scaling feedback with large language models and examining when it helps](https://arxiv.org/abs/2612.21169)
-- **[arXiv cs.CY]** [SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment](https://arxiv.org/abs/2612.21973)
+- **[NBER Working Papers]** [The Center of the World Economy: Past, Present, and Future -- by Jeffrey D. Sachs](https://www.nber.org/papers/w36105#fromrss)
+- **[NBER Working Papers]** [How Do Venture Capitalists Make Decisions? Ten Years Later -- by Paul Gompers, Will Gornall, Steven N. Kaplan, Ilya A. Strebulaev](https://www.nber.org/papers/w36114#fromrss)
+- **[NBER Working Papers]** [Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare -- by Johanna Catherine Maclean, Stefan Pichler, Nicolas R. Ziebarth](https://www.nber.org/papers/w36115#fromrss)
+- **[NBER Working Papers]** [Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance -- by Jaedo Choi, Nitya Pandalai-Nayar, Hiroshi Toma](https://www.nber.org/papers/w36117#fromrss)
+- **[NBER Working Papers]** [Coworkers and Careers: Workplace Skill Composition and the Upward Mobility of Non-College Workers -- by Francis M. Dillon, Edward L. Glaeser, William R. Kerr](https://www.nber.org/papers/w36118#fromrss)
+- **[NBER Working Papers]** [Structural Transformation of Land and the Carbon Balance -- by Nicolas Coeurdacier, Cécile Gaubert, Emeric Henry](https://www.nber.org/papers/w36119#fromrss)
+- **[NBER Working Papers]** [The What and How of Measuring Digital Platform Work -- by Anne Polivka](https://www.nber.org/papers/w36120#fromrss)
+- **[NBER Working Papers]** [Beyond Beliefs: Experimental Evidence on Follow-Through Frictions at School Transitions -- by Carla Coccia, Eric V. Edmonds, Martina Jakob, Mauricio Romero](https://www.nber.org/papers/w36121#fromrss)
+- **[NBER Working Papers]** [In Heels and Backwards: The Economic Cost of Women Doing More for Less -- by David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo, Knut Røed, Anna M. Salomons](https://www.nber.org/papers/w36123#fromrss)
+- **[NBER Working Papers]** [Geographic Funding Risk and Market Power in Deposit Markets -- by Juan Martin Morelli, Matias Moretti, Venky Venkateswaran](https://www.nber.org/papers/w36126#fromrss)
+- **[NBER Working Papers]** [The Shape of Beliefs: Forecast Skewness and Treasury Bonds -- by Adem Atmaz, Michael D. Bauer, Andrea M. Buffa, Mikhail Chernov](https://www.nber.org/papers/w36127#fromrss)
+- **[NBER Working Papers]** [The Effects of Exposure to Waterborne Lead on AFQT Scores -- by Joseph P. Ferrie, Bhashkar Mazumder, Karl Schulze](https://www.nber.org/papers/w36128#fromrss)
 
 ### Management & Strategy
 
-- **[McKinsey Insights]** [Europe on the move: A conversation with EQT’s Christian Sinding](https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding)
-- **[McKinsey Insights]** [McKinsey Global Institute: 2026 in charts](https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts)
-- **[McKinsey Insights]** [The trust imperative: Getting AI-era financial metrics right](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right)
+- **[McKinsey Insights]** [Agents need master data management, and it needs them](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them)
 
 ### Industry & Market
 
-- **[MIT Technology Review]** [The Download: Teaching robots to move and the AI clone economy](https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/)
-- **[MIT Technology Review]** [AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)
+- **[MIT Technology Review]** [The Download: The internet’s bot takeover and introducing AI @ Work](https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/)
+- **[MIT Technology Review]** [Bots have taken over the internet. The data confirms it](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/)
+- **[MIT Technology Review]** [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/)
+- **[MIT Technology Review]** [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/)
+- **[MIT Technology Review]** [Introducing AI @ Work](https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/)
 
 ### Energy & Infrastructure Cost
 
-- **[Data Center Dynamics]** [Visa to establish data center in France](https://www.datacenterdynamics.com/en/news/visa-to-establish-data-center-in-france/)
-- **[Data Center Dynamics]** [Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah](https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/)
-- **[Data Center Dynamics]** [Glesys brings first 4MW live at Oulu data center, Finland](https://www.datacenterdynamics.com/en/news/glesys-brings-first-4mw-live-at-oulu-data-center-finland/)
-- **[Data Center Dynamics]** [Tokyo Tatemono joins CapitaLand on Osaka data center development](https://www.datacenterdynamics.com/en/news/tokyo-tatemono-joins-capitaland-on-osaka-data-center-development/)
-- **[Data Center Dynamics]** [CoreWeave secures further $4.3 billion credit facility for GPU purchases](https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/)
-- **[Data Center Dynamics]** [Taiwanese plastics company Formosa partners with Fubon for 80MW data center](https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/)
-- **[Data Center Dynamics]** [EE to pilot 2G switch-off trials next year ahead of phased retirement from 2029](https://www.datacenterdynamics.com/en/news/ee-to-pilot-2g-switch-off-trials-next-year-ahead-of-phased-retirement-from-2029/)
-- **[Data Center Dynamics]** [Equinix backs Amogy ammonia-to-power pilot project at Jurong Island in Singapore](https://www.datacenterdynamics.com/en/news/equinix-backs-amogy-ammonia-to-power-pilot-project-at-jurong-island-in-singapore/)
-- **[Data Center Dynamics]** [TCS piping in liquid-cooled AI data centers](https://www.datacenterdynamics.com/en/whitepapers/tcs-piping-in-liquid-cooled-ai-data-centers/)
-- **[Data Center Dynamics]** [Oracle completes OpenAI's Abilene Stargate campus in Texas ahead of schedule](https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/)
-- **[Data Center Dynamics]** [Corevex Digital launches to deploy prefabricated AI data centers at energized sites](https://www.datacenterdynamics.com/en/news/corevex-digital-launches-to-deploy-prefabricated-ai-data-centers-at-energized-sites/)
-- **[Data Center Dynamics]** [Nscale and Ionic Digital briefly explored merger](https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger/)
+- **[Data Center Dynamics]** [Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia](https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/)
+- **[Data Center Dynamics]** [Nscale in talks with Google for possible equity investment - report](https://www.datacenterdynamics.com/en/news/nscale-in-talks-with-google-for-possible-equity-investment-report/)
+- **[Data Center Dynamics]** [UK's Norfolk and Norwich NHS Trust requests to keep data center on-site](https://www.datacenterdynamics.com/en/news/uks-norfolk-and-norwich-nhs-trust-requests-to-keep-data-center-on-site/)
+- **[Data Center Dynamics]** [Sustainable procurement for resilient, low-carbon data centers](https://www.datacenterdynamics.com/en/whitepapers/sustainable-procurement-for-resilient-low-carbon-data-centers/)
+- **[Data Center Dynamics]** [Nebius taps Neos Networks for multi-terabit connectivity to support UK AI expansion](https://www.datacenterdynamics.com/en/news/nebius-taps-neos-networks-for-multi-terabit-connectivity-to-support-uk-ai-expansion/)
+- **[Data Center Dynamics]** [US DOE to provide up to $30m in funding to develop solid carbon fuel cell technology](https://www.datacenterdynamics.com/en/news/us-doe-to-provide-up-to-30m-in-funding-to-develop-solid-carbon-fuel-cell-technology/)
+- **[Data Center Dynamics]** [GPU power management start-up Neuralwatt raises $7m in seed funding](https://www.datacenterdynamics.com/en/news/gpu-power-management-start-up-neuralwatt-raises-7m-in-seed-funding/)
+- **[Data Center Dynamics]** [Microsoft recruiting for carbon-free energy director](https://www.datacenterdynamics.com/en/news/microsoft-recruiting-for-carbon-free-energy-director/)
 
 ---
 
