@@ -9,6 +9,51 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-16
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact](https://arxiv.org/abs/2612.19340)
+- **[arXiv econ.GN]** [Dividing the Rents](https://arxiv.org/abs/2612.21356)
+- **[arXiv econ.GN]** [What Is a New Model Worth? Testing the Valuation of New Goods in the Market for Language-Model Inference](https://arxiv.org/abs/2612.22049)
+- **[arXiv econ.GN]** [Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal](https://arxiv.org/abs/2612.19432)
+- **[arXiv econ.GN]** [Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France](https://arxiv.org/abs/2612.22804)
+- **[arXiv econ.GN]** [When Experimental Economics Meets Large Language Models: Evidence-based Tactics](https://arxiv.org/abs/2505.21371)
+- **[arXiv econ.GN]** [The Dispossessed: Land Acquisitions and Dissent against the State in Africa](https://arxiv.org/abs/2606.09642)
+- **[arXiv econ.GN]** [Learning to Adopt Generative AI](https://arxiv.org/abs/2410.19806)
+- **[arXiv econ.GN]** [Connecting the Spatially Resolved Food System from Photosynthesis to Metabolism](https://arxiv.org/abs/2412.10421)
+- **[arXiv cs.CY]** [Intelligent Feedback for Individualized Introductory Programming Exercises](https://arxiv.org/abs/2612.19867)
+- **[arXiv cs.CY]** [Is it "the student" or "the misconception"? Scaling feedback with large language models and examining when it helps](https://arxiv.org/abs/2612.21169)
+- **[arXiv cs.CY]** [SCOPE: LLM-Driven Scenario Simulation for AI Impact Assessment](https://arxiv.org/abs/2612.21973)
+
+### Management & Strategy
+
+- **[McKinsey Insights]** [Europe on the move: A conversation with EQT’s Christian Sinding](https://www.mckinsey.com/featured-insights/insights-on-europe/podcasts-and-videos/europe-on-the-move-a-conversation-with-eqts-christian-sinding)
+- **[McKinsey Insights]** [McKinsey Global Institute: 2026 in charts](https://www.mckinsey.com/mgi/our-research/mckinsey-global-institute-2026-in-charts)
+- **[McKinsey Insights]** [The trust imperative: Getting AI-era financial metrics right](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-trust-imperative-getting-ai-era-financial-metrics-right)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [The Download: Teaching robots to move and the AI clone economy](https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/)
+- **[MIT Technology Review]** [AI taught robots to think. Now they need to learn to move.](https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Visa to establish data center in France](https://www.datacenterdynamics.com/en/news/visa-to-establish-data-center-in-france/)
+- **[Data Center Dynamics]** [Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah](https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/)
+- **[Data Center Dynamics]** [Glesys brings first 4MW live at Oulu data center, Finland](https://www.datacenterdynamics.com/en/news/glesys-brings-first-4mw-live-at-oulu-data-center-finland/)
+- **[Data Center Dynamics]** [Tokyo Tatemono joins CapitaLand on Osaka data center development](https://www.datacenterdynamics.com/en/news/tokyo-tatemono-joins-capitaland-on-osaka-data-center-development/)
+- **[Data Center Dynamics]** [CoreWeave secures further $4.3 billion credit facility for GPU purchases](https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/)
+- **[Data Center Dynamics]** [Taiwanese plastics company Formosa partners with Fubon for 80MW data center](https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/)
+- **[Data Center Dynamics]** [EE to pilot 2G switch-off trials next year ahead of phased retirement from 2029](https://www.datacenterdynamics.com/en/news/ee-to-pilot-2g-switch-off-trials-next-year-ahead-of-phased-retirement-from-2029/)
+- **[Data Center Dynamics]** [Equinix backs Amogy ammonia-to-power pilot project at Jurong Island in Singapore](https://www.datacenterdynamics.com/en/news/equinix-backs-amogy-ammonia-to-power-pilot-project-at-jurong-island-in-singapore/)
+- **[Data Center Dynamics]** [TCS piping in liquid-cooled AI data centers](https://www.datacenterdynamics.com/en/whitepapers/tcs-piping-in-liquid-cooled-ai-data-centers/)
+- **[Data Center Dynamics]** [Oracle completes OpenAI's Abilene Stargate campus in Texas ahead of schedule](https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/)
+- **[Data Center Dynamics]** [Corevex Digital launches to deploy prefabricated AI data centers at energized sites](https://www.datacenterdynamics.com/en/news/corevex-digital-launches-to-deploy-prefabricated-ai-data-centers-at-energized-sites/)
+- **[Data Center Dynamics]** [Nscale and Ionic Digital briefly explored merger](https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger/)
+
+---
+
 ## 2026-12-15
 
 ### Research & Working Papers
