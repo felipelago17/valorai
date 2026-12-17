@@ -9,6 +9,41 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-17
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [Geopolitical Barriers to Globalization](https://arxiv.org/abs/2509.12084)
+- **[arXiv econ.GN]** [AI in Science: Early Insights](https://arxiv.org/abs/2609.28504)
+- **[arXiv econ.GN]** [Stochastic Networked Governance: Misesian Institutional Dynamics and Critical Topological Fragility in a Positive-Sum Agent-Based Model](https://arxiv.org/abs/2604.19968)
+- **[arXiv econ.GN]** [The Price of Isolation: Estimating the Ecosystem Cost of Symmetric Two-Sided A/B Testing](https://arxiv.org/abs/2608.04432)
+- **[arXiv cs.CY]** [Supervised and Unsupervised analysis of Student Academic Performance from Moodle Activity Logs](https://arxiv.org/abs/2612.25161)
+- **[arXiv cs.CY]** [Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible](https://arxiv.org/abs/2612.25166)
+- **[arXiv cs.CY]** [Surveys as Microfoundations of Social Simulations with Large Language Models](https://arxiv.org/abs/2612.25170)
+- **[arXiv cs.CY]** [FirmSafeEval: A Framework for Inconsistency Reporting in Multilingual Safety Evaluations](https://arxiv.org/abs/2612.25178)
+- **[arXiv cs.CY]** [AI Defenders: Large Language Model Opponents for Practising Mutation Testing in Code Defenders](https://arxiv.org/abs/2612.25184)
+- **[arXiv cs.CY]** [Software Engineering in the Age of Delegation](https://arxiv.org/abs/2612.25195)
+- **[arXiv cs.CY]** [AI in IR: Replicating International Relations Experiments on Large Language Models](https://arxiv.org/abs/2612.25204)
+- **[arXiv cs.CY]** [Heat Resilience in Sight: Climate-Conditioned Thermal Affordance of Streetscapes Across Cities and Seasons](https://arxiv.org/abs/2612.25211)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [The Download: AI’s year in 10 charts and China’s grip on rare earths](https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/)
+- **[MIT Technology Review]** [Why is the world so worried about China’s control of rare earths?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/)
+- **[MIT Technology Review]** [These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Microsoft data centers in New Jersey and France face lawsuits](https://www.datacenterdynamics.com/en/news/microsoft-data-centers-in-new-jersey-and-france-face-lawsuits/)
+- **[Data Center Dynamics]** [Plans filed for 45MW data center in Chicago, Illinois](https://www.datacenterdynamics.com/en/news/plans-filed-for-45mw-data-center-in-chicago-illinois/)
+- **[Data Center Dynamics]** [Bridge DC signs MoU with Itochu to develop data centers in Japan](https://www.datacenterdynamics.com/en/news/bridge-dc-signs-mou-with-itochu-to-develop-data-centers-in-japan/)
+- **[Data Center Dynamics]** [Colt DCS data center in London reaches ready for service](https://www.datacenterdynamics.com/en/news/colt-dcs-data-center-in-london-reaches-ready-for-service/)
+- **[Data Center Dynamics]** [Beale Infrastructure tops out data center outside Tulsa, Oklahoma](https://www.datacenterdynamics.com/en/news/beale-infrastructure-tops-out-data-center-outside-tulsa-oklahoma/)
+- **[Data Center Dynamics]** [European data center startup Calcore secures €31m in pre-seed funding](https://www.datacenterdynamics.com/en/news/european-data-center-startup-calcore-secures-31m-in-pre-seed-funding/)
+- **[Data Center Dynamics]** [Sponsored: Why modern DCIM is the foundation for AI-ready data centers](https://www.datacenterdynamics.com/en/marketwatch/why-modern-dcim-is-the-foundation-for-ai-ready-data-centers/)
+
+---
+
 ## 2026-12-16
 
 ### Research & Working Papers
