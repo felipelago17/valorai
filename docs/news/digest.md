@@ -9,6 +9,45 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-18
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [Data centres on the distribution grid underuse their connection capacity](https://arxiv.org/abs/2612.28439)
+- **[arXiv econ.GN]** [Patent-as-a-Service: Frontier Labs Towards the Global Economy. When Does an Intellectual-Property Line Add to Tokens? A Conditional Analysis of Frontier AI Business Models](https://arxiv.org/abs/2612.28442)
+- **[arXiv econ.GN]** [When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market](https://arxiv.org/abs/2612.28958)
+- **[arXiv econ.GN]** [More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies](https://arxiv.org/abs/2612.29189)
+- **[arXiv econ.GN]** [How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions](https://arxiv.org/abs/2612.29231)
+- **[arXiv econ.GN]** [From student-AI interaction to final artefact: Attributing methodological responsibility in a GenAI-supported postgraduate assignment](https://arxiv.org/abs/2612.27280)
+- **[arXiv econ.GN]** [Solar and Storage under Advanced Net Metering: Complementarity, and Cost Recovery](https://arxiv.org/abs/2610.40650)
+- **[arXiv econ.GN]** [Economic Policy Uncertainty Index for Poland: Data, Construction, and Validation](https://arxiv.org/abs/2611.05640)
+- **[arXiv cs.CY]** [Every Stop Counts, Even the Illegal Ones: Passenger Demand from Bus CCTV and Telematics in Nairobi and Kigali](https://arxiv.org/abs/2612.27241)
+- **[arXiv cs.CY]** [From Functional Superfluity to Social Dispensability: On the Bounded Authority of Technical Success](https://arxiv.org/abs/2612.27270)
+- **[arXiv cs.CY]** [Ask Again: How Often Do Large Language Models Give a Different Creative Idea?](https://arxiv.org/abs/2612.27661)
+- **[arXiv cs.CY]** [Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students](https://arxiv.org/abs/2612.27893)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [The shocking methane math of the data center boom](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/)
+- **[MIT Technology Review]** [Longevity seekers are usually the bad guys. One couple wants to flip the script.](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Meta denies reports it is behind data center target, claims to have achieved annual 2026 goal](https://www.datacenterdynamics.com/en/news/meta-denies-reports-it-is-behind-data-center-target-claims-to-have-achieved-annual-2026-goal/)
+- **[Data Center Dynamics]** [Amazon to deploy reclaimed wastewater cooling system at up to 1GW Mississippi data center campus](https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/)
+- **[Data Center Dynamics]** [Cologix gains approval for data center outside Minneapolis, Minnesota](https://www.datacenterdynamics.com/en/news/cologix-gains-approval-for-data-center-outside-minneapolis-minnesota/)
+- **[Data Center Dynamics]** [Anax Power and GRC partner to deploy modular data centers powered by gas pipeline pressure](https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/)
+- **[Data Center Dynamics]** [Swedish firm signs deal to build three 300MW data centers in Oman](https://www.datacenterdynamics.com/en/news/swedish-firm-signs-deal-to-build-three-300mw-data-centers-in-oman/)
+- **[Data Center Dynamics]** [Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea](https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea/)
+- **[Data Center Dynamics]** [Nautilus sells floating barge data center in California](https://www.datacenterdynamics.com/en/news/nautilus-sells-floating-barge-data-center-in-california/)
+- **[Data Center Dynamics]** [Sangrix enters into $36.3m in securities purchase agreements to fund AI pivot](https://www.datacenterdynamics.com/en/news/sangrix-enters-into-363m-in-securities-purchase-agreements-to-fund-ai-pivot/)
+- **[Data Center Dynamics]** [Morgan Stanley to invest up to $600m in AI data center developer Colovore](https://www.datacenterdynamics.com/en/news/morgan-stanley-to-invest-up-to-600m-in-ai-data-center-developer-colovore/)
+- **[Data Center Dynamics]** [Sponsored: The new economics of AI infrastructure](https://www.datacenterdynamics.com/en/marketwatch/the-new-economics-of-ai-infrastructure/)
+- **[Data Center Dynamics]** [Eaton launches NeoCore medium-voltage solid state transformer system](https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/)
+- **[Uptime Institute Journal]** [Cutting AI carbon requires more than energy efficiency](https://journal.uptimeinstitute.com/cutting-ai-carbon-requires-more-than-energy-efficiency/)
+
+---
+
 ## 2026-12-17
 
 ### Research & Working Papers
