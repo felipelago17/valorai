@@ -9,6 +9,29 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-19
+
+### Industry & Market
+
+- **[MIT Technology Review]** [The Download: Changing Hollywood’s longevity narrative](https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Sponsored: Rethinking the inner workings of the data center](https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/)
+- **[Data Center Dynamics]** [GPUs in Greenhouses](https://www.datacenterdynamics.com/en/analysis/gpus-in-greenhouses/)
+- **[Data Center Dynamics]** [Indonesia's MettaDC partners with local real estate firm for two data center projects](https://www.datacenterdynamics.com/en/news/indonesias-mettadc-partners-with-local-real-estate-firm-for-two-data-center-projects/)
+- **[Data Center Dynamics]** [Gov't data centers launch in India and South Korea](https://www.datacenterdynamics.com/en/news/govt-data-centers-launch-in-india-and-south-korea/)
+- **[Data Center Dynamics]** [Digital boiler startup Superheat launches GPU-powered water heating system](https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/)
+- **[Data Center Dynamics]** [Iren launches cloud service in Canada](https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada/)
+- **[Data Center Dynamics]** [Nvidia begins to lay out terms for 'regional cloud providers'](https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/)
+- **[Data Center Dynamics]** [DCD podcast out now: Rich Miller, the OG data center journalist](https://www.datacenterdynamics.com/en/news/dcd-podcast-out-now-rich-miller-the-og-data-center-journalist/)
+- **[Data Center Dynamics]** [Unified telemetry strategy for data centers](https://www.datacenterdynamics.com/en/whitepapers/unified-telemetry-strategy-for-data-centers/)
+- **[Data Center Dynamics]** [Sponsored: Is your data center site network Ready?](https://www.datacenterdynamics.com/en/opinions/is-your-data-center-site-network-ready/)
+- **[Data Center Dynamics]** [Carrier Connect leases data center in Toronto, Canada](https://www.datacenterdynamics.com/en/news/carrier-connect-leases-data-center-in-toronto-canada/)
+- **[Data Center Dynamics]** [Locals warn about lack of impact assessment on planned Lombardy data center](https://www.datacenterdynamics.com/en/news/locals-warn-about-lack-of-impact-assessment-on-planned-lombardy-data-center/)
+
+---
+
 ## 2026-12-18
 
 ### Research & Working Papers

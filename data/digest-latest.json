@@ -1,298 +1,118 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
-      "title": "Data centres on the distribution grid underuse their connection capacity",
-      "url": "https://arxiv.org/abs/2612.28439",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Patent-as-a-Service: Frontier Labs Towards the Global Economy. When Does an Intellectual-Property Line Add to Tokens? A Conditional Analysis of Frontier AI Business Models",
-      "url": "https://arxiv.org/abs/2612.28442",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
-      "url": "https://arxiv.org/abs/2612.28958",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies",
-      "url": "https://arxiv.org/abs/2612.29189",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions",
-      "url": "https://arxiv.org/abs/2612.29231",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "From student-AI interaction to final artefact: Attributing methodological responsibility in a GenAI-supported postgraduate assignment",
-      "url": "https://arxiv.org/abs/2612.27280",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Solar and Storage under Advanced Net Metering: Complementarity, and Cost Recovery",
-      "url": "https://arxiv.org/abs/2610.40650",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Economic Policy Uncertainty Index for Poland: Data, Construction, and Validation",
-      "url": "https://arxiv.org/abs/2611.05640",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Every Stop Counts, Even the Illegal Ones: Passenger Demand from Bus CCTV and Telematics in Nairobi and Kigali",
-      "url": "https://arxiv.org/abs/2612.27241",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "From Functional Superfluity to Social Dispensability: On the Bounded Authority of Technical Success",
-      "url": "https://arxiv.org/abs/2612.27270",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Ask Again: How Often Do Large Language Models Give a Different Creative Idea?",
-      "url": "https://arxiv.org/abs/2612.27661",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students",
-      "url": "https://arxiv.org/abs/2612.27893",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Rethinking Standard Compliance in the LLM Era",
-      "url": "https://arxiv.org/abs/2612.28136",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Discerning Changes in the Global Geography of Cybercrime",
-      "url": "https://arxiv.org/abs/2612.28333",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "An Ethical Standard for AI-led Interviews",
-      "url": "https://arxiv.org/abs/2612.28497",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "url": "https://arxiv.org/abs/2612.28743",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "A Trust Map for AI: Approaching Trustworthy AI as a Socio-Technical Research Practice",
-      "url": "https://arxiv.org/abs/2612.28843",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "The Escalation Dynamics of Social Unrest and Protest",
-      "url": "https://arxiv.org/abs/2612.29215",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Large language models tailor political information to users' stated and inferred beliefs",
-      "url": "https://arxiv.org/abs/2612.29217",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Coordinating AI Agent Emergency Shutdowns",
-      "url": "https://arxiv.org/abs/2612.29291",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "GPU Cybersecurity in Intelligent Transportation Systems and Beyond: An Overlooked Critical Concern",
-      "url": "https://arxiv.org/abs/2612.27493",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Discovering Open Source Software for Social Good with LLM Agents: A Curated Dataset",
-      "url": "https://arxiv.org/abs/2612.27548",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "A Description is Worth a Million Clicks",
-      "url": "https://arxiv.org/abs/2612.27582",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Digital Twins for Chemical Engineering Research, Education, and Outreach",
-      "url": "https://arxiv.org/abs/2612.27644",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
-      "url": "https://arxiv.org/abs/2612.27710",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Schemas of Suspicion: Human assertions of suspicious behavior on Reddit",
-      "url": "https://arxiv.org/abs/2612.27741",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "EduAgent: A Visual Feedback Agent for Teaching Python to Novices",
-      "url": "https://arxiv.org/abs/2612.28067",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "FAIR-ALLOC: A Trajectory-Level Audit of Fairness in Feedback-Driven LLM Multi-Agent Allocation Systems",
-      "url": "https://arxiv.org/abs/2612.28372",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Do Large Language Models Read Mental States Consistently? Assessing Mental-State Recognition Using the Reading the Mind in the Eyes Test",
-      "url": "https://arxiv.org/abs/2612.28693",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Fact-Checking in T\\\"urkiye: A Large-Scale Computational Analysis of Institutional Practices and Content",
-      "url": "https://arxiv.org/abs/2612.28775",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Sustainable and Resilient Hyperscale AI Data Centers: A Systematic Review and Integrated Multi-Domain Framework",
-      "url": "https://arxiv.org/abs/2612.28933",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Humanity in the Age of AI: Reassessing 2025's Existential-Risk Narratives",
-      "url": "https://arxiv.org/abs/2512.04119",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Reordering Stream Output for Group Fairness: Algorithms, Proofs, and Extended Experiments",
-      "url": "https://arxiv.org/abs/2601.08976",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Generalizing Fair Top-$k$ Selection: An Integrative Approach",
-      "url": "https://arxiv.org/abs/2603.04689",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "The Mutations of Machine Speech",
-      "url": "https://arxiv.org/abs/2609.09496",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "The shocking methane math of the data center boom",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
       "source": "MIT Technology Review",
       "category": "Industry & Market"
     },
     {
-      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-      "source": "MIT Technology Review",
-      "category": "Industry & Market"
-    },
-    {
-      "title": "Meta denies reports it is behind data center target, claims to have achieved annual 2026 goal",
-      "url": "https://www.datacenterdynamics.com/en/news/meta-denies-reports-it-is-behind-data-center-target-claims-to-have-achieved-annual-2026-goal/",
+      "title": "Sponsored: Rethinking the inner workings of the data center",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Amazon to deploy reclaimed wastewater cooling system at up to 1GW Mississippi data center campus",
-      "url": "https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/",
+      "title": "GPUs in Greenhouses",
+      "url": "https://www.datacenterdynamics.com/en/analysis/gpus-in-greenhouses/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Cologix gains approval for data center outside Minneapolis, Minnesota",
-      "url": "https://www.datacenterdynamics.com/en/news/cologix-gains-approval-for-data-center-outside-minneapolis-minnesota/",
+      "title": "Indonesia's MettaDC partners with local real estate firm for two data center projects",
+      "url": "https://www.datacenterdynamics.com/en/news/indonesias-mettadc-partners-with-local-real-estate-firm-for-two-data-center-projects/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Anax Power and GRC partner to deploy modular data centers powered by gas pipeline pressure",
-      "url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/",
+      "title": "Gov't data centers launch in India and South Korea",
+      "url": "https://www.datacenterdynamics.com/en/news/govt-data-centers-launch-in-india-and-south-korea/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Swedish firm signs deal to build three 300MW data centers in Oman",
-      "url": "https://www.datacenterdynamics.com/en/news/swedish-firm-signs-deal-to-build-three-300mw-data-centers-in-oman/",
+      "title": "Digital boiler startup Superheat launches GPU-powered water heating system",
+      "url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea",
-      "url": "https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea/",
+      "title": "Iren launches cloud service in Canada",
+      "url": "https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Nautilus sells floating barge data center in California",
-      "url": "https://www.datacenterdynamics.com/en/news/nautilus-sells-floating-barge-data-center-in-california/",
+      "title": "Nvidia begins to lay out terms for 'regional cloud providers'",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Sangrix enters into $36.3m in securities purchase agreements to fund AI pivot",
-      "url": "https://www.datacenterdynamics.com/en/news/sangrix-enters-into-363m-in-securities-purchase-agreements-to-fund-ai-pivot/",
+      "title": "DCD podcast out now: Rich Miller, the OG data center journalist",
+      "url": "https://www.datacenterdynamics.com/en/news/dcd-podcast-out-now-rich-miller-the-og-data-center-journalist/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Morgan Stanley to invest up to $600m in AI data center developer Colovore",
-      "url": "https://www.datacenterdynamics.com/en/news/morgan-stanley-to-invest-up-to-600m-in-ai-data-center-developer-colovore/",
+      "title": "Unified telemetry strategy for data centers",
+      "url": "https://www.datacenterdynamics.com/en/whitepapers/unified-telemetry-strategy-for-data-centers/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Sponsored: The new economics of AI infrastructure",
-      "url": "https://www.datacenterdynamics.com/en/marketwatch/the-new-economics-of-ai-infrastructure/",
+      "title": "Sponsored: Is your data center site network Ready?",
+      "url": "https://www.datacenterdynamics.com/en/opinions/is-your-data-center-site-network-ready/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Eaton launches NeoCore medium-voltage solid state transformer system",
-      "url": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
+      "title": "Carrier Connect leases data center in Toronto, Canada",
+      "url": "https://www.datacenterdynamics.com/en/news/carrier-connect-leases-data-center-in-toronto-canada/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Cutting AI carbon requires more than energy efficiency",
-      "url": "https://journal.uptimeinstitute.com/cutting-ai-carbon-requires-more-than-energy-efficiency/",
-      "source": "Uptime Institute Journal",
+      "title": "Locals warn about lack of impact assessment on planned Lombardy data center",
+      "url": "https://www.datacenterdynamics.com/en/news/locals-warn-about-lack-of-impact-assessment-on-planned-lombardy-data-center/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "ERCOT pushes Texas data center grid connection study results back to October 2027",
+      "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Flatpack data centers can be built quickly, but running them well is harder",
+      "url": "https://www.datacenterdynamics.com/en/opinions/flatpack-data-centers-can-be-built-quickly-but-running-them-well-is-harder/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Google launches $850m data center in Uruguay",
+      "url": "https://www.datacenterdynamics.com/en/news/google-launches-850m-data-center-in-uruguay/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Power requirements for AI data center in Maritsa, Bulgaria, rise to 1.05GW",
+      "url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Town council in Memmingen, Germany, advances planning process for three new data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/town-council-in-memmingen-germany-advances-planning-process-for-three-new-data-centers/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Apple files to build second data center in Waukee, Iowa",
+      "url": "https://www.datacenterdynamics.com/en/news/apple-files-to-build-second-data-center-in-waukee-iowa/",
+      "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     }
   ]
