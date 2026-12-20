@@ -9,6 +9,14 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-20
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Back to the future: Are we designing data centers for tomorrow or yesterday?](https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday/)
+
+---
+
 ## 2026-12-19
 
 ### Industry & Market
