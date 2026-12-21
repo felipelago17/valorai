@@ -9,6 +9,42 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-21
+
+### Research & Working Papers
+
+- **[NBER Working Papers]** [Who Benefits from U.S. Permitting Reform? -- by Kyle C. Meng, Ivan Rudik](https://www.nber.org/papers/w36147#fromrss)
+- **[NBER Working Papers]** [On the Sharing of New Knowledge through Academic Journals -- by Lorenzo Ductor, Marcel Fafchamps, Sanjeev Goyal, Fulin Guo](https://www.nber.org/papers/w36148#fromrss)
+- **[NBER Working Papers]** [Decision Assistance and Steering in Health Insurance -- by Ian McCarthy, Evan Saltzman](https://www.nber.org/papers/w36149#fromrss)
+- **[NBER Working Papers]** [The Interpersonal Transmission of Bias in Expert Judgement: Theory and Evidence -- by Filipe R. Campante, Davin Chor](https://www.nber.org/papers/w36152#fromrss)
+- **[NBER Working Papers]** [Conduct in U.S. Labor Markets -- by Michael Rubens, Bradley Setzler, Chen Yeh](https://www.nber.org/papers/w36153#fromrss)
+- **[NBER Working Papers]** [Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers -- by Jacob Bastian](https://www.nber.org/papers/w36157#fromrss)
+- **[NBER Working Papers]** [Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship -- by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, Owen M. Zidar, Eric Zwick](https://www.nber.org/papers/w36158#fromrss)
+- **[NBER Working Papers]** [An Experimental Evaluation of Messaging Interventions to Improve Student Attendance and Achievement in a National Charter School Network -- by Catherine Asher, Brian Jacob, Chihiro Tanigawa](https://www.nber.org/papers/w36159#fromrss)
+- **[NBER Working Papers]** [A Theory of Complexity Aversion -- by Xavier Gabaix](https://www.nber.org/papers/w36160#fromrss)
+- **[NBER Working Papers]** [Measuring Hidden Inter-dependence: A Conceptual Framework and an Application to US-China Linkages -- by Kun Cai, Zhi Wang, Shang-Jin Wei, Kunfu Zhu](https://www.nber.org/papers/w36163#fromrss)
+- **[NBER Working Papers]** [Artificial Intelligence and the Brave New World in Finance -- by Markus K. Brunnermeier](https://www.nber.org/papers/w36164#fromrss)
+- **[NBER Working Papers]** [Optimal (Un)Conventional Monetary Policy -- by Andrey Alexandrov, Markus K. Brunnermeier](https://www.nber.org/papers/w36165#fromrss)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [The Download: AI’s hidden methane problem and our hunt for young innovators](https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/)
+- **[MIT Technology Review]** [The six worst technologies of 2026](https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Power Upp acquires site in Andrews County, Texas, for 200MW off-grid data center campus](https://www.datacenterdynamics.com/en/news/power-upp-acquires-site-in-andrews-county-texas-for-200mw-off-grid-data-center-campus/)
+- **[Data Center Dynamics]** [Getting started with InfluxDB 3 and Telegraf for data center monitoring](https://www.datacenterdynamics.com/en/whitepapers/getting-started-with-influxdb-3-and-telegraf-for-data-center-monitoring/)
+- **[Data Center Dynamics]** [FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico](https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/)
+- **[Data Center Dynamics]** [DCD Magazine #63: The Virginia demand dilemma](https://www.datacenterdynamics.com/en/magazines/dcd-magazine-63-the-virginia-demand-dilemma/)
+- **[Data Center Dynamics]** [Telecom Italia secures €500m financing from EIB to boost 5G, cloud, and data center infrastructure in Italy](https://www.datacenterdynamics.com/en/news/telecom-italia-secures-500m-financing-from-eib-to-boost-5g-cloud-and-data-center-infrastructure-in-italy/)
+- **[Data Center Dynamics]** [Aggreko launches UPS rental fleet for North American data center customers](https://www.datacenterdynamics.com/en/news/aggreko-launches-ups-rental-fleet-for-north-american-data-center-customers/)
+- **[Data Center Dynamics]** [Nscale's paused Monarch Compute Campus suffered partial structural collapse](https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/)
+- **[Data Center Dynamics]** [Granite deploys containerized data center in Copenhagen, Denmark](https://www.datacenterdynamics.com/en/news/granite-deploys-containerized-data-center-in-copenhagen-denmark/)
+- **[Data Center Dynamics]** [Sponsored: Operational excellence starts with the right people](https://www.datacenterdynamics.com/en/marketwatch/operational-excellence-starts-with-the-right-people/)
+
+---
+
 ## 2026-12-20
 
 ### Energy & Infrastructure Cost
