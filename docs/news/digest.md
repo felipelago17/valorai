@@ -9,6 +9,39 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-22
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [Quantifying the Cost of Formalization: Evidence from a License Requirement on a Short-Term-Rental Platform](https://arxiv.org/abs/2612.32321)
+- **[arXiv econ.GN]** [Measuring Intelligence in Markets: The Human Baseline Paradox](https://arxiv.org/abs/2612.32430)
+- **[arXiv econ.GN]** [Model Misspecification and the Annuity Puzzle: Why Demand for Level Annuities Vanishes](https://arxiv.org/abs/2612.32882)
+- **[arXiv econ.GN]** [Automated Collection of Data on Occupational Regulation Using AI Agents](https://arxiv.org/abs/2612.33717)
+- **[arXiv econ.GN]** [Estimating the Economic Complexity of Services through the Organization of Work](https://arxiv.org/abs/2612.34847)
+- **[arXiv econ.GN]** [Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions](https://arxiv.org/abs/2612.32070)
+- **[arXiv econ.GN]** [From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams](https://arxiv.org/abs/2612.32963)
+- **[arXiv econ.GN]** [Beat It, Then Like It: What Online Ratings Tell Users Who Might Fail](https://arxiv.org/abs/2612.33965)
+- **[arXiv econ.GN]** [Deep Learning in the Sequence Space](https://arxiv.org/abs/2509.13623)
+- **[arXiv econ.GN]** [From Exposure to Use: Who Takes Up AI at Work?](https://arxiv.org/abs/2604.18849)
+- **[arXiv econ.GN]** [Equilibrium Transition and Cartel Formation: A Structural Analysis of Chile's Pharmacy Cartel](https://arxiv.org/abs/2609.14487)
+- **[arXiv econ.GN]** [AI in the Enterprise: How People Use M365 Copilot Chat](https://arxiv.org/abs/2605.23958)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [The Download: The year’s worst tech and biology’s AI reckoning](https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/)
+- **[MIT Technology Review]** [AI in science: 5 existential questions, answered](https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/)
+- **[MIT Technology Review]** [MIT Technology Review’s most popular stories of 2026](https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Trane Technologies to pay $6.75bn for cooling vendor BAC](https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/)
+- **[Data Center Dynamics]** [Energy storage strategies for the data center power chain](https://www.datacenterdynamics.com/en/whitepapers/energy-storage-strategies-for-the-data-center-power-chain/)
+- **[Data Center Dynamics]** [What is the right size for AI in the UK?](https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/)
+- **[Data Center Dynamics]** [DCD Magazine issue 63 out now: The Virginia demand dilemma](https://www.datacenterdynamics.com/en/news/dcd-magazine-issue-63-out-now-the-virginia-demand-dilemma/)
+- **[Data Center Dynamics]** [AI’s next hardware race is in the mechanical room](https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room/)
+
+---
+
 ## 2026-12-21
 
 ### Research & Working Papers
