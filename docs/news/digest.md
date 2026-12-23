@@ -9,6 +9,43 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-23
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [What Interdisciplinarity Scores Hide: Decomposing Rao-Stirling Diversity and Its Association with Citations](https://arxiv.org/abs/2612.35564)
+- **[arXiv econ.GN]** [Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities](https://arxiv.org/abs/2612.37404)
+- **[arXiv econ.GN]** [Beyond the Price at the Pump: Energy News and Inflation Expectations](https://arxiv.org/abs/2612.37441)
+- **[arXiv econ.GN]** [Forecasting Electricity Prices via a Smooth Transition Regression Model](https://arxiv.org/abs/2612.37459)
+- **[arXiv econ.GN]** [Blended Finance: From First Principles to Practice](https://arxiv.org/abs/2612.35568)
+- **[arXiv econ.GN]** [AI can effectively promote belief in conspiracies unless truth constrained](https://arxiv.org/abs/2601.05050)
+- **[arXiv econ.GN]** [Beyond Pairwise Distance: Cognitive Traversal Distance as a Holistic Measure of Scientific Novelty](https://arxiv.org/abs/2602.06607)
+- **[arXiv cs.CY]** [AIrtist: Agentic Concept Development for Contemporary-Art Installations](https://arxiv.org/abs/2612.35548)
+- **[arXiv cs.CY]** [A Confucian Relational Responsibility Framework for AI Governance](https://arxiv.org/abs/2612.35580)
+- **[arXiv cs.CY]** [A Topological Approach to Modeling Knowledge States](https://arxiv.org/abs/2612.35719)
+- **[arXiv cs.CY]** [Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support](https://arxiv.org/abs/2612.36623)
+- **[arXiv cs.CY]** [HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation](https://arxiv.org/abs/2612.36904)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [The Download: Science’s existential AI crisis and the right to know](https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/)
+- **[MIT Technology Review]** [This astrophysicist’s techniques could reveal the very first stars](https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [CoreWeave plans 140MW data center in Ellisville, Mississippi](https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/)
+- **[Data Center Dynamics]** [Sovereign Green plots potential 1.2GW data center in Western Australia](https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/)
+- **[Data Center Dynamics]** [eBay plans 24.9MW data center in Carson City, Nevada](https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/)
+- **[Data Center Dynamics]** [Japan targets 30GW of power infrastructure by 2035 as data center demand surges](https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/)
+- **[Data Center Dynamics]** [Nvidia mulls development of data center in Albania, country’s prime minister says](https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/)
+- **[Data Center Dynamics]** [Sponsored: Building at speed, performing at scale](https://www.datacenterdynamics.com/en/marketwatch/building-at-speed-performing-at-scale/)
+- **[Data Center Dynamics]** [Nebius signs $778m GPU deal with State of Israel](https://www.datacenterdynamics.com/en/news/nebius-signs-778m-gpu-deal-with-state-of-israel/)
+- **[Data Center Dynamics]** [UK government could pause post-2030 grid connection offers, threatening data center development - report](https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/)
+- **[Data Center Dynamics]** [DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit](https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/)
+- **[Data Center Dynamics]** [EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates](https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/)
+
+---
+
 ## 2026-12-22
 
 ### Research & Working Papers

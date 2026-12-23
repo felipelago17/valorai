@@ -1,405 +1,261 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
-      "title": "Quantifying the Cost of Formalization: Evidence from a License Requirement on a Short-Term-Rental Platform",
-      "url": "https://arxiv.org/abs/2612.32321",
+      "title": "What Interdisciplinarity Scores Hide: Decomposing Rao-Stirling Diversity and Its Association with Citations",
+      "url": "https://arxiv.org/abs/2612.35564",
       "source": "arXiv econ.GN",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Measuring Intelligence in Markets: The Human Baseline Paradox",
-      "url": "https://arxiv.org/abs/2612.32430",
+      "title": "Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities",
+      "url": "https://arxiv.org/abs/2612.37404",
       "source": "arXiv econ.GN",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Model Misspecification and the Annuity Puzzle: Why Demand for Level Annuities Vanishes",
-      "url": "https://arxiv.org/abs/2612.32882",
+      "title": "Beyond the Price at the Pump: Energy News and Inflation Expectations",
+      "url": "https://arxiv.org/abs/2612.37441",
       "source": "arXiv econ.GN",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Automated Collection of Data on Occupational Regulation Using AI Agents",
-      "url": "https://arxiv.org/abs/2612.33717",
+      "title": "Forecasting Electricity Prices via a Smooth Transition Regression Model",
+      "url": "https://arxiv.org/abs/2612.37459",
       "source": "arXiv econ.GN",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Estimating the Economic Complexity of Services through the Organization of Work",
-      "url": "https://arxiv.org/abs/2612.34847",
+      "title": "Blended Finance: From First Principles to Practice",
+      "url": "https://arxiv.org/abs/2612.35568",
       "source": "arXiv econ.GN",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Stateless AI Traders in a Continuous Double Auction: A Study of Agentic Markets and Agentic Institutions",
-      "url": "https://arxiv.org/abs/2612.32070",
+      "title": "AI can effectively promote belief in conspiracies unless truth constrained",
+      "url": "https://arxiv.org/abs/2601.05050",
       "source": "arXiv econ.GN",
       "category": "Research & Working Papers"
     },
     {
-      "title": "From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams",
-      "url": "https://arxiv.org/abs/2612.32963",
+      "title": "Beyond Pairwise Distance: Cognitive Traversal Distance as a Holistic Measure of Scientific Novelty",
+      "url": "https://arxiv.org/abs/2602.06607",
       "source": "arXiv econ.GN",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Beat It, Then Like It: What Online Ratings Tell Users Who Might Fail",
-      "url": "https://arxiv.org/abs/2612.33965",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Deep Learning in the Sequence Space",
-      "url": "https://arxiv.org/abs/2509.13623",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "From Exposure to Use: Who Takes Up AI at Work?",
-      "url": "https://arxiv.org/abs/2604.18849",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Equilibrium Transition and Cartel Formation: A Structural Analysis of Chile's Pharmacy Cartel",
-      "url": "https://arxiv.org/abs/2609.14487",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "AI in the Enterprise: How People Use M365 Copilot Chat",
-      "url": "https://arxiv.org/abs/2605.23958",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Solar power and neighbours dominate European electricity price variation: an analysis using XAI",
-      "url": "https://arxiv.org/abs/2606.19118",
-      "source": "arXiv econ.GN",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Empirical Evaluation of the Elephant--Goldfish Interaction Model in Undergraduate Agentic Software Engineering",
-      "url": "https://arxiv.org/abs/2612.31409",
+      "title": "AIrtist: Agentic Concept Development for Contemporary-Art Installations",
+      "url": "https://arxiv.org/abs/2612.35548",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "AI For Everyone: Measuring Assumptions and Mapping a Curriculum in Financial Services",
-      "url": "https://arxiv.org/abs/2612.31411",
+      "title": "A Confucian Relational Responsibility Framework for AI Governance",
+      "url": "https://arxiv.org/abs/2612.35580",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "There are only Three Examples in Machine Ethics",
-      "url": "https://arxiv.org/abs/2612.31435",
+      "title": "A Topological Approach to Modeling Knowledge States",
+      "url": "https://arxiv.org/abs/2612.35719",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Spatiotemporal cultural scenes indicators for the United States from Google Places data",
-      "url": "https://arxiv.org/abs/2612.31687",
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "url": "https://arxiv.org/abs/2612.36623",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Beyond the Fence Line: The Land Use Impact of AI Datacenters",
-      "url": "https://arxiv.org/abs/2612.31883",
+      "title": "HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation",
+      "url": "https://arxiv.org/abs/2612.36904",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Decolonising Australian Computing Education: A Critical Political Economy Framework for Neoliberal Resistance and Indigenous Self-Determination",
-      "url": "https://arxiv.org/abs/2612.31893",
+      "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+      "url": "https://arxiv.org/abs/2612.37647",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Inside the Hive Mind: Mining Reddit Discussions to Characterize Public Perception of Cybersecurity",
-      "url": "https://arxiv.org/abs/2612.32270",
+      "title": "Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors",
+      "url": "https://arxiv.org/abs/2612.35764",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Fine-Grained Evaluation of AI Scribe Deployment Using Clinician Feedback and Edit Data",
-      "url": "https://arxiv.org/abs/2612.32645",
+      "title": "Detecting Social Bots Without Labeled Bot Accounts: Platform-Neutral, Language-Informed Behavioral Supervision",
+      "url": "https://arxiv.org/abs/2612.35937",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "YatCC-AI: LLM Empowered Computer Education Platform and Practice",
-      "url": "https://arxiv.org/abs/2612.34010",
+      "title": "Safe, Age-Appropriate GenAI from the Perspectives of Platforms, Parents, and Children",
+      "url": "https://arxiv.org/abs/2612.36039",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation",
-      "url": "https://arxiv.org/abs/2612.34021",
+      "title": "Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map",
+      "url": "https://arxiv.org/abs/2612.36061",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "KMAP-E: A Knowledge-Graph Controlled LLM Peer Learning System with Evidence Traces",
-      "url": "https://arxiv.org/abs/2612.34283",
+      "title": "Decision Model for Automatic Short Answer Grading",
+      "url": "https://arxiv.org/abs/2612.36396",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "SAGE: A Guardrailed LLM Tutoring System with Scaffolded Self-Regulated Learning for Adult Education",
-      "url": "https://arxiv.org/abs/2612.34661",
+      "title": "Weighing the scales: Language models as judges of regulatory impact assessments",
+      "url": "https://arxiv.org/abs/2612.37043",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Signature-Style",
-      "url": "https://arxiv.org/abs/2612.34998",
+      "title": "Hybrid AI Platform for Automated Grading of Handwritten Mathematical Solutions",
+      "url": "https://arxiv.org/abs/2612.37190",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "How AI Can Be Used To Contribute To Poverty Alleviation Without Deepening Inequality",
-      "url": "https://arxiv.org/abs/2612.35349",
+      "title": "Opinion Dynamics Across Coupled Topics: A Multidimensional Friedkin-Johnsen Model of Polarization, Disagreement, and Algorithmic Filtering",
+      "url": "https://arxiv.org/abs/2612.37380",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Social Robots and Loneliness: A Meta-Analysis",
-      "url": "https://arxiv.org/abs/2612.31372",
+      "title": "MARTA Reach: Toward an On-Demand Multimodal Transit System in Atlanta",
+      "url": "https://arxiv.org/abs/2308.02681",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Rethinking uncertain geographic context and scale in urban trajectory data through hybrid quantum range queries",
-      "url": "https://arxiv.org/abs/2612.31422",
+      "title": "Responsible Data Stewardship: Generative AI and the Digital Waste Problem",
+      "url": "https://arxiv.org/abs/2505.21720",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Awareness and willingness to use autonomous vehicles: Sociodemographic and behavioural inequalities in the Barcelona metropolitan region",
-      "url": "https://arxiv.org/abs/2612.31432",
+      "title": "Synthetic social data: trials and tribulations",
+      "url": "https://arxiv.org/abs/2510.19952",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Getting It Done or Learning to Do It? How Programming Students Navigate Generative AI",
-      "url": "https://arxiv.org/abs/2612.31456",
+      "title": "Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies",
+      "url": "https://arxiv.org/abs/2603.26673",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "The Paradox of Cheap Compute: How AI and Human Effort Interact in Contests",
-      "url": "https://arxiv.org/abs/2612.31648",
+      "title": "CompanionHarm: A Multi-Turn Benchmark for Detecting Harms in Real-World AI Companion Conversations",
+      "url": "https://arxiv.org/abs/2608.25377",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Understanding AI Psychosis as a Culture-Bound Syndrome: Intervention Approaches for AI-Grounded Interactional Distress",
-      "url": "https://arxiv.org/abs/2612.31715",
+      "title": "GreenPassport: Infrastructure- and Route-Resolved Carbon Accounting for Cross-Border AI Inference Services",
+      "url": "https://arxiv.org/abs/2609.06784",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "LLM Risk Management in Orbital Capacity and Space Sustainability",
-      "url": "https://arxiv.org/abs/2612.31841",
+      "title": "Bye-bye, Bluebook? Automating Legal Drudgery With AI-Augmented Rule Following",
+      "url": "https://arxiv.org/abs/2505.02763",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "TAREEK: An Automated Traffic Simulation Framework for Any U.S. Metropolitan Area",
-      "url": "https://arxiv.org/abs/2612.32080",
+      "title": "Revisiting Some Misconceptions and Limitations Regarding Algorithmic Fairness",
+      "url": "https://arxiv.org/abs/2506.12556",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "OrdersLab: Proactive and Self-Evolving LLM Agents for Long-Horizon Social Evolution",
-      "url": "https://arxiv.org/abs/2612.32086",
+      "title": "Human-AI Interactions and the Psychological Triad: A Multi-Domain Survey of Cognitive, Behavioral, and Emotional Impacts",
+      "url": "https://arxiv.org/abs/2510.17753",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling",
-      "url": "https://arxiv.org/abs/2612.32296",
+      "title": "How Does \"English (US)\" Become the Default? Triangulating Structural Bias Across the LLM Pipeline",
+      "url": "https://arxiv.org/abs/2604.04204",
       "source": "arXiv cs.CY",
       "category": "Research & Working Papers"
     },
     {
-      "title": "Local Hire, Global Model: A Cross-National Conjoint Experiment on Applicant Identity and Recruiter Instructions in LLM-Assisted Screening",
-      "url": "https://arxiv.org/abs/2612.32343",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Framing substitution and proxy confidence: a qualitative study of medical students' LLM use during clerkships",
-      "url": "https://arxiv.org/abs/2612.32562",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "From orienteering maps to 3D-printed tactile maps: An open-source tool co-designed with blind readers",
-      "url": "https://arxiv.org/abs/2612.32577",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Avatars as a Medium for Anonymized Sharing of Personal Testimonials. Perceived Authenticity, Empathy, and Prosocial Outcomes",
-      "url": "https://arxiv.org/abs/2612.32594",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "CharterQA: Answering Everyday Citizen Questions from Source-Linked Government Service Records",
-      "url": "https://arxiv.org/abs/2612.32664",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Modulating LLM Behavioral Preferences by Reweighting Just a Few Weights",
-      "url": "https://arxiv.org/abs/2612.32819",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review",
-      "url": "https://arxiv.org/abs/2612.32959",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Witnessing AI Execution: Location Assurance for Datacentre Workloads",
-      "url": "https://arxiv.org/abs/2612.33292",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Should We Let the LLM Decide? Diagnosing How Model Priors Bias Annotations and Downstream Estimates",
-      "url": "https://arxiv.org/abs/2612.33457",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Source Presentation Effects in AI-Assisted Fact-Checking of Political News: Impacts on Transparency, Fairness, and Effectiveness",
-      "url": "https://arxiv.org/abs/2612.33661",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Motivated Chain-of-Thought and Reduced Scrutiny in LLM Judges",
-      "url": "https://arxiv.org/abs/2612.33793",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary",
-      "url": "https://arxiv.org/abs/2612.33806",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Sociotechnical epidemiology: a proposed glossary for population-based inquiry and governance",
-      "url": "https://arxiv.org/abs/2612.33842",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "A Policy-as-Code Framework for CRA and NIS2 Compliance Tracking: Design and Early Deployment in a National Public-Sector Pilot",
-      "url": "https://arxiv.org/abs/2612.33848",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives",
-      "url": "https://arxiv.org/abs/2612.33857",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Locks Leave Footprints: Learning Where and How to Open Simple Password-Locked Sandbagging Models Without the Password or Labels",
-      "url": "https://arxiv.org/abs/2612.33995",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Plausible but Wrong: A Statistical Evaluation of GPT Models on High-Stakes Migration Statistics",
-      "url": "https://arxiv.org/abs/2612.34578",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "A sociotechnical analysis of the influence of the Santos Dumont supercomputer on Brazilian scientific production and collaboration",
-      "url": "https://arxiv.org/abs/2612.35005",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management",
-      "url": "https://arxiv.org/abs/2612.35051",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
-      "url": "https://arxiv.org/abs/2612.35465",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Brokerage in the Black Box: Swing States, Strategic Ambiguity, and the Global Politics of AI Governance",
-      "url": "https://arxiv.org/abs/2601.06412",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "Seeking Human Security Consensus: A Unified Value Scale for Generative AI Value Safety",
-      "url": "https://arxiv.org/abs/2601.09112",
-      "source": "arXiv cs.CY",
-      "category": "Research & Working Papers"
-    },
-    {
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
       "source": "MIT Technology Review",
       "category": "Industry & Market"
     },
     {
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "title": "This astrophysicist’s techniques could reveal the very first stars",
+      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
       "source": "MIT Technology Review",
       "category": "Industry & Market"
     },
     {
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "source": "MIT Technology Review",
-      "category": "Industry & Market"
-    },
-    {
-      "title": "Trane Technologies to pay $6.75bn for cooling vendor BAC",
-      "url": "https://www.datacenterdynamics.com/en/news/trane-technologies-to-pay-675bn-for-cooling-vendor-bac/",
+      "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "Energy storage strategies for the data center power chain",
-      "url": "https://www.datacenterdynamics.com/en/whitepapers/energy-storage-strategies-for-the-data-center-power-chain/",
+      "title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+      "url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "What is the right size for AI in the UK?",
-      "url": "https://www.datacenterdynamics.com/en/analysis/what-is-the-right-size-for-ai-in-the-uk/",
+      "title": "eBay plans 24.9MW data center in Carson City, Nevada",
+      "url": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "DCD Magazine issue 63 out now: The Virginia demand dilemma",
-      "url": "https://www.datacenterdynamics.com/en/news/dcd-magazine-issue-63-out-now-the-virginia-demand-dilemma/",
+      "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+      "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     },
     {
-      "title": "AI’s next hardware race is in the mechanical room",
-      "url": "https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room/",
+      "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Sponsored: Building at speed, performing at scale",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/building-at-speed-performing-at-scale/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "Nebius signs $778m GPU deal with State of Israel",
+      "url": "https://www.datacenterdynamics.com/en/news/nebius-signs-778m-gpu-deal-with-state-of-israel/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "UK government could pause post-2030 grid connection offers, threatening data center development - report",
+      "url": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
+      "url": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/",
+      "source": "Data Center Dynamics",
+      "category": "Energy & Infrastructure Cost"
+    },
+    {
+      "title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
+      "url": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
       "source": "Data Center Dynamics",
       "category": "Energy & Infrastructure Cost"
     }
