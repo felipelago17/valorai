@@ -9,6 +9,42 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-24
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [Adversarial Hiring](https://arxiv.org/abs/2612.38607)
+- **[arXiv econ.GN]** [Replications and specification range analyses with selectively blinded AI agents](https://arxiv.org/abs/2612.38654)
+- **[arXiv econ.GN]** [Generative AI in diplomacy: Evidence from the United Nations](https://arxiv.org/abs/2612.38665)
+- **[arXiv econ.GN]** [Taking It to Heart: Calibration, Predictive Validity, and the Revision of Survival Expectations after a Cardiovascular Event](https://arxiv.org/abs/2612.38850)
+- **[arXiv econ.GN]** [A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion](https://arxiv.org/abs/2612.37828)
+- **[arXiv econ.GN]** [A harmonised multiscale dataset of human and Earth systems across political jurisdictions](https://arxiv.org/abs/2612.38928)
+- **[arXiv econ.GN]** [Climate Attention and the Macroeconomy](https://arxiv.org/abs/2505.04669)
+- **[arXiv econ.GN]** [Local and Neighboring Food Retail Supply and Population across Japan's Municipalities](https://arxiv.org/abs/2611.02533)
+- **[arXiv cs.CY]** [Correct Numbers, Wrong Records: Record-Level Evaluation of LLM Quantity Extraction](https://arxiv.org/abs/2612.37887)
+- **[arXiv cs.CY]** [For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done](https://arxiv.org/abs/2612.38765)
+- **[arXiv cs.CY]** [Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures](https://arxiv.org/abs/2612.38810)
+- **[arXiv cs.CY]** [Physics-hybrid emulation preserves street-scale thermal responses to urban design interventions](https://arxiv.org/abs/2612.39414)
+
+### Industry & Market
+
+- **[MIT Technology Review]** [AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/)
+- **[MIT Technology Review]** [The problem with crop-based jet fuel](https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/)
+- **[MIT Technology Review]** [Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.](https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/)
+
+### Energy & Infrastructure Cost
+
+- **[Data Center Dynamics]** [Megaspeed to face criminal charges in Singapore - report](https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/)
+- **[Data Center Dynamics]** [Out now: The End of Year Supplement 2026](https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/)
+- **[Data Center Dynamics]** [PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand](https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/)
+- **[Data Center Dynamics]** [Sponsored: Data center safety: AI infrastructure risks](https://www.datacenterdynamics.com/en/marketwatch/data-center-safety-ai-infrastructure-risks/)
+- **[Data Center Dynamics]** [The 100-hour threshold](https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/)
+- **[Data Center Dynamics]** [Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027](https://www.datacenterdynamics.com/en/opinions/why-investors-are-rethinking-data-center-deals-and-what-they-want-to-see-in-2027/)
+- **[Data Center Dynamics]** [Data center contractors aren’t short on work, they’re short on visibility](https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility/)
+- **[Data Center Dynamics]** [Humain signs deals for AI data center power infrastructure](https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/)
+
+---
+
 ## 2026-12-23
 
 ### Research & Working Papers
