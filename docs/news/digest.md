@@ -9,6 +9,25 @@ Roughly 90 days of history are kept on this page; the latest run is also written
 ---
 
 <!-- DIGEST_START -->
+## 2026-12-25
+
+### Research & Working Papers
+
+- **[arXiv econ.GN]** [What Prevents Health Insurance Take-up? Quantifying Frictions and Policy Responses](https://arxiv.org/abs/2612.39940)
+- **[arXiv econ.GN]** [Kritik der Neuronalen Vernunft - Pathologies and Remedies in Deep Learning for Dynamic Economic Models](https://arxiv.org/abs/2612.39990)
+- **[arXiv econ.GN]** [Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea](https://arxiv.org/abs/2612.40114)
+- **[arXiv econ.GN]** [Grant or Loan? Allocating Impact Capital under Scarcity](https://arxiv.org/abs/2612.40709)
+- **[arXiv econ.GN]** [Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts](https://arxiv.org/abs/2612.41197)
+- **[arXiv cs.CY]** [HikmaTech: AI-Driven University of the Future Model for Autonomous Knowledge Institutions](https://arxiv.org/abs/2612.39777)
+- **[arXiv cs.CY]** [The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI](https://arxiv.org/abs/2612.40457)
+- **[arXiv cs.CY]** [A System Dynamics Model for Physical Limits on Recursive Self-Improvement in Artificial Intelligence](https://arxiv.org/abs/2612.40616)
+- **[arXiv cs.CY]** [Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents](https://arxiv.org/abs/2612.40764)
+- **[arXiv cs.CY]** [No AI, AI Before, AI After, or AI Throughout? How AI Workflow Configuration Shapes Experiences and Outcomes in Workplace Tasks](https://arxiv.org/abs/2612.39877)
+- **[arXiv cs.CY]** [Scaling Laws of Machine Learning Conference Peer Review](https://arxiv.org/abs/2612.39915)
+- **[arXiv cs.CY]** [Agentic AI in Project Management](https://arxiv.org/abs/2612.40131)
+
+---
+
 ## 2026-12-24
 
 ### Research & Working Papers
